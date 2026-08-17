@@ -1,0 +1,90 @@
+{
+  "HitCount": "2",
+  "Request": {
+    "Query": "gid:229",
+    "ResultType": "Core",
+    "Page": "1"
+  },
+  "RecordList": {
+    "Record": [
+      {
+        "Person": {
+          "FamilyName": "Thomas",
+          "GivenName": "Alan Jeffrey",
+          "Initials": "A",
+          "Title": "Professor",
+          "Alias": {
+            "value": "-266078",
+            "Source": "MRC"
+          }
+        },
+        "Grant": {
+          "Funder": {
+            "Name": "Alzheimer's Society",
+            "pubMedSearchTerm": "Alzheimer's Society",
+            "FundRefID": "https://doi.org/10.13039/501100000320"
+          },
+          "Id": "229",
+          "Alias": "229",
+          "Title": "Understanding the Basis and Interaction of Non-cognitive and Cognitive Symptoms in Dementia with Lewy Bodies",
+          "Abstract": {
+            "value": "Aims: Our DTC will examine the neurobiological basis of three key non-cognitive symptoms in DLB (depression, cognitive fluctuations and gait impairment) and their relationship to cognitive impairments. These symptoms cause substantial distress to patients and burden to carers. The DTC draws on the expertise of thirteen clinical and basic scientists spanning nine specialities, four of whom are new to dementia research. Methods: We propose five interlinked projects (Newcastle BRU is committed to supporting an additional DTC project) using a range of scientific methodologies. The first project utilises post mortem brain tissue to investigate depression and its relationship to executive impairment in dementia by assessing specific molecular signatures related to synuclein pathology. The other four projects study fluctuations, depression, gait disturbance and their shared mechanisms and span much of the translational pathway from mouse models through human brain tissue to neuroimaging data and gait analysis. Expected Outcomes: Newcastle has a strong track record of taking laboratory findings into clinical practice (e.g. dopamine deficits to DaTSCAN imaging). Identified pathophysiological mechanisms will be developed in future clinical studies to improve diagnosis and treatment. Findings will be disseminated through NE Dementia Alliance (includes Alzheimer's Society), academic meetings and peer reviewed journals.",
+            "Language": "en",
+            "Type": "scientific"
+          },
+          "Type": "Doctoral Training Centre",
+          "Stream": "Biomedical",
+          "StartDate": "2015-09-01",
+          "EndDate": "2019-02-28",
+          "Amount": {
+            "value": 350000.0,
+            "Currency": "GBP"
+          }
+        },
+        "Institution": {
+          "Name": "University of Newcastle",
+          "RORID": "01kj2bm70",
+          "RorOfficialName": "Newcastle University"
+        }
+      },
+      {
+        "Person": {
+          "FamilyName": "Sabatelli",
+          "GivenName": "Mario",
+          "Initials": "M",
+          "Title": "Prof.",
+          "Alias": {
+            "value": "4165",
+            "Source": "Telethon"
+          }
+        },
+        "Grant": {
+          "Funder": {
+            "Name": "Telethon Italy",
+            "pubMedSearchTerm": "Telethon",
+            "FundRefID": "https://doi.org/10.13039/501100002426"
+          },
+          "Id": "229",
+          "Alias": "229",
+          "Title": "CHRONIC INFLAMMATORY DEMYELINATING POLYRADICULO-NEUROPATHY: ELECTROPHYSIOLOGICAL AND IMMUNOPATHOLOGICAL STUDIES (COMPARISON WITH HEREDITARY DEMYELINATING POLYNEUROPATH AND CORRELATION WITH RESPONS TO THERAPY)",
+          "Abstract": {
+            "value": "Abstract not available",
+            "Language": "en",
+            "Type": "lay"
+          },
+          "Type": "General projects",
+          "Stream": "Telethon Grant Projects - 1992",
+          "StartDate": "1992-12-22",
+          "EndDate": "1994-12-21",
+          "Amount": {
+            "value": 56810.26,
+            "Currency": "EUR"
+          }
+        },
+        "Institution": {
+          "Name": "Universit\u00e0 Cattolica del Sacro Cuore, Istituto di Neurologia"
+        }
+      }
+    ]
+  }
+}

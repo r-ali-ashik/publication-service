@@ -1,0 +1,66 @@
+{
+  "HitCount": "1",
+  "Request": {
+    "Query": "gid:MC_UU_00028/7",
+    "ResultType": "Core",
+    "Page": "1"
+  },
+  "RecordList": {
+    "Record": {
+      "Person": {
+        "FamilyName": "Chinnery",
+        "GivenName": "Patrick F.",
+        "Initials": "PF",
+        "Title": "Prof",
+        "Alias": [
+          {
+            "value": "-170988",
+            "Source": "MRC"
+          },
+          {
+            "value": "0000-0002-7065-6617",
+            "Source": "ORCID"
+          },
+          {
+            "value": "EF86A4AB-D765-4C21-9D08-A49D0180CA6E",
+            "Source": "Wellcome Trust"
+          }
+        ]
+      },
+      "Grant": {
+        "Funder": {
+          "Name": "Medical Research Council",
+          "pubMedSearchTerm": "Medical Research Council",
+          "FundRefID": "https://doi.org/10.13039/501100000265"
+        },
+        "Id": "MC_UU_00028/7",
+        "Alias": "MC_UU_00028/7",
+        "Title": "Mitochondrial genomics in human health and diseases. (How variation in nuclear and mitochondrial DNA causes rare mitochondrial diseases and common late-onset human disorders)",
+        "Abstract": [
+          {
+            "value": "My laboratory research group is primarily interested in mixed populations of mitochondrial DNA (mtDNA heteroplasmy) \u2013 how it arises in cells, how the proportion of mutated mtDNA varies between cells in one organ, how it changes over time, and how high levels cause disease \u2013 including through interactions with the nuclear genome. This is important, because the level of heteroplasmy is the main factor determining disease severity in patients with genetic mitochondrial diseases, and in common disorders such as Parkinson\u2019s disease where mtDNA mutations play a role. We are tackling this in three ways: (i) Defining the genetic and cell biological mechanisms underpinning transmission of mtDNA heteroplasmy down the maternal line, including the germ-line genetic bottleneck. (ii) Understanding the tissue segregation of mtDNA heteroplasmy during development and throughout life. (iii) Understanding the dynamics of somatic mtDNA mutations which arise during the life course. Our approaches use cell and animal models, human tissue, high-throughput single cell sequencing, functional genomics, super-resolution imaging, mathematical, statistical and computational techniques. I also lead a clinical translational research team based in the Department of Clinical Neurosciences which focusses on: (i) Advancing our ability to diagnose mitochondrial disorders using whole genome sequencing, systematised phenotyping and other \u2018omic technologies. (ii) Experimental medicine and early phase clinical trials in mitochondrial disorders.",
+            "Language": "en",
+            "Type": "scientific"
+          },
+          {
+            "value": "Mitochondrial diseases affect ~1 in 4300 people, cause major disability and mortality, and currently have no treatment. We are using genetic and cell biology methods to define new genes responsible for mitochondrial disorders, and to understand how they affect different organs in the body in different ways. We are interested in two key mechanisms: how genetic mutations of mitochondrial DNA (mtDNA) are inherited, how they are distributed throughout the body, and how mitochondria communicate with the cell nucleus. Our aim is to develop new treatments for these disorders, and ultimately to prevent these diseases from occurring.",
+            "Language": "en",
+            "Type": "lay"
+          }
+        ],
+        "Type": "Unit",
+        "Stream": "Unit - University Unit",
+        "StartDate": "2022-04-01",
+        "EndDate": "2027-03-31",
+        "Amount": {
+          "value": 1630000.0,
+          "Currency": "GBP"
+        }
+      },
+      "Institution": {
+        "Name": "UNIVERSITY OF CAMBRIDGE",
+        "RORID": "ror.org/013meh722"
+      }
+    }
+  }
+}

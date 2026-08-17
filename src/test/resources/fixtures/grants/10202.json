@@ -1,0 +1,55 @@
+{
+  "HitCount": "1",
+  "Request": {
+    "Query": "gid:10202",
+    "ResultType": "Core",
+    "Page": "1"
+  },
+  "RecordList": {
+    "Record": {
+      "Person": {
+        "FamilyName": "Wellbrock",
+        "GivenName": "Claudia",
+        "Initials": "C",
+        "Title": "Professor",
+        "Alias": {
+          "value": "455459",
+          "Source": "CRUK"
+        }
+      },
+      "Grant": {
+        "Funder": {
+          "Name": "Cancer Research UK",
+          "pubMedSearchTerm": "Cancer Research UK",
+          "FundRefID": "https://doi.org/10.13039/501100000289"
+        },
+        "Id": "10202",
+        "Alias": [
+          "10202",
+          "A10202"
+        ],
+        "Title": "The role of SRC kinases in adhesion-dependent signalling in melanoma",
+        "Abstract": [
+          {
+            "value": "Members of the family of Src kinases are key players in the metastatic behaviour of cancer cells, and the activity of Src kinases is deregulated in metastatic melanoma. Src kinases link the tumour-microenvironment to intracellular events by controlling adhesion-dependent signalling, and one of their intracellular targets is beta-catenin. Beta-catenin is deregulated in ~30% of melanomas and is involved in melanoma progression. Importantly, beta-catenin stimulates the expression of the melanoma specific transcription factor MITF, which is essential for melanoma cell growth and invasion.This project will examine the role of Src kinases as mediators of adhesion-dependent signalling in melanoma. The specific aims are to dissect the mechanism of the Src kinase mediated regulation of beta-catenin and MITF, and to identify Src kinase downstream effectors and proteins interacting with Src kinases in invading melanoma cells. Findings from these studies will uncover novel links between adhesion-dependent signalling and the invasive behaviour of melanoma cells. They can lead to the identification of new therapeutic targets and new prognostic markers, and this can help developing novel therapeutic strategies for treating melanoma.Besides standard biochemical and cell biological approaches to study the link between Src kinases, beta-catenin and MITF, this link will also be examined by using RNAi in three-dimensional (3D) cell systems that imitate aspects of tumour cell-invasion. These studies will be accompanied by analyses in human tumour samples. A high-throughput screen to identify Src kinase-interacting proteins will be performed using a Protein fragment Complementation assay (PCA). PCA based protein-protein interactions are measured by fusion of proteins of interest to reporter protein-fragments. In the case of an interaction the reporter folds into an active structure and in this screen this will provide survival under selecting conditions. This approach allows the expression of bait and prey in cells in which the interaction is relevant, all post-translational modifications will occur, and the screen can be performed in a 3D-collagen-microenvironment. The analysis of identified protein-protein interactions in vitro will help to develop protocols for in vivo PCA-imaging using luciferase as reporter. As a second approach to identify novel Src kinase effectors, a rescue-screen will be performed. In this screen Src kinase controlled invasion will be inhibited in melanoma cells using a Src kinase inhibitor, and the loss of Src kinase activity will be compensated by expression of a melanoma cell cDNA-expression library.",
+            "Language": "en",
+            "Type": "scientific"
+          },
+          {
+            "value": "To understand cellular signalling linked to melanoma initiation and progression. This includes signalling that provides tumour-specificity, and adhesion-dependent signalling in the context of tumour-microenvironment. The ultimate goal is to identify new therapeutic targets and new prognostic markers for melanoma.",
+            "Language": "en",
+            "Type": "lay"
+          }
+        ],
+        "Type": "Research Careers Committee - Fellowship",
+        "Stream": "Research Careers Committee",
+        "StartDate": "2009-01-01",
+        "EndDate": "2013-12-31"
+      },
+      "Institution": {
+        "Name": "University of Manchester",
+        "RORID": "https://ror.org/027m9bs27"
+      }
+    }
+  }
+}

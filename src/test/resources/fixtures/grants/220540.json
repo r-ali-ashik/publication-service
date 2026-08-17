@@ -1,0 +1,365 @@
+{
+  "HitCount": "8",
+  "Request": {
+    "Query": "gid:220540",
+    "ResultType": "Core",
+    "Page": "1"
+  },
+  "RecordList": {
+    "Record": [
+      {
+        "Person": {
+          "FamilyName": "Rayner",
+          "GivenName": "Julian",
+          "Initials": "J",
+          "Title": "Professor",
+          "Alias": [
+            {
+              "value": "-348206",
+              "Source": "MRC"
+            },
+            {
+              "value": "0000-0002-9835-1014",
+              "Source": "ORCID"
+            },
+            {
+              "value": "E72278DD-FE3E-4701-8D91-A49D017DA612",
+              "Source": "Wellcome Trust"
+            }
+          ]
+        },
+        "Grant": {
+          "Funder": {
+            "Name": "Wellcome Trust",
+            "pubMedSearchTerm": "Wellcome Trust",
+            "FundRefID": "https://doi.org/10.13039/100010269"
+          },
+          "Id": "220540",
+          "Doi": "10.35802/220540",
+          "Alias": "220540",
+          "Title": "Wellcome Sanger Institute Quinquennial Review 2021-2026",
+          "Type": "Sanger Review",
+          "Stream": "Cross-Remit",
+          "StartDate": "2021-10-01",
+          "EndDate": "2026-09-30",
+          "Amount": {
+            "value": 342200000.0,
+            "Currency": "GBP"
+          }
+        },
+        "Institution": {
+          "Name": "UNIVERSITY OF CAMBRIDGE",
+          "RORID": "ror.org/013meh722"
+        }
+      },
+      {
+        "Person": {
+          "FamilyName": "Campbell",
+          "GivenName": "Peter",
+          "Initials": "P",
+          "Title": "Dr",
+          "Alias": [
+            {
+              "value": "0000-0002-3921-0510",
+              "Source": "ORCID"
+            },
+            {
+              "value": "F15629D4-E63D-40D6-9F80-A49D0180B971",
+              "Source": "Wellcome Trust"
+            }
+          ]
+        },
+        "Grant": {
+          "Funder": {
+            "Name": "Wellcome Trust",
+            "pubMedSearchTerm": "Wellcome Trust",
+            "FundRefID": "https://doi.org/10.13039/100010269"
+          },
+          "Id": "220540",
+          "Doi": "10.35802/220540",
+          "Alias": "220540",
+          "Title": "Wellcome Sanger Institute Quinquennial Review 2021-2026",
+          "Type": "Sanger Review",
+          "Stream": "Cross-Remit",
+          "StartDate": "2021-10-01",
+          "EndDate": "2026-09-30",
+          "Amount": {
+            "value": 342200000.0,
+            "Currency": "GBP"
+          }
+        },
+        "Institution": {
+          "Name": "Wellcome Sanger Institute",
+          "RORID": "05cy4wa09",
+          "RorOfficialName": "Wellcome Sanger Institute"
+        }
+      },
+      {
+        "Person": {
+          "FamilyName": "Anderson",
+          "GivenName": "Carl",
+          "Initials": "C",
+          "Title": "Dr",
+          "Alias": [
+            {
+              "value": "-320784",
+              "Source": "MRC"
+            },
+            {
+              "value": "CDFCFE54-FF3D-4DDA-ADB7-A4EF00E4D17F",
+              "Source": "Wellcome Trust"
+            }
+          ]
+        },
+        "Grant": {
+          "Funder": {
+            "Name": "Wellcome Trust",
+            "pubMedSearchTerm": "Wellcome Trust",
+            "FundRefID": "https://doi.org/10.13039/100010269"
+          },
+          "Id": "220540",
+          "Doi": "10.35802/220540",
+          "Alias": "220540",
+          "Title": "Wellcome Sanger Institute Quinquennial Review 2021-2026",
+          "Type": "Sanger Review",
+          "Stream": "Cross-Remit",
+          "StartDate": "2021-10-01",
+          "EndDate": "2026-09-30",
+          "Amount": {
+            "value": 342200000.0,
+            "Currency": "GBP"
+          }
+        },
+        "Institution": {
+          "Name": "Wellcome Sanger Institute",
+          "RORID": "05cy4wa09",
+          "RorOfficialName": "Wellcome Sanger Institute"
+        }
+      },
+      {
+        "Person": {
+          "FamilyName": "Blaxter",
+          "GivenName": "Mark",
+          "Initials": "M",
+          "Title": "Prof",
+          "Alias": [
+            {
+              "value": "-736916",
+              "Source": "MRC"
+            },
+            {
+              "value": "0000-0003-2861-949X",
+              "Source": "ORCID"
+            },
+            {
+              "value": "04F1EE7B-D35F-4688-9E8C-A49D017A81D9",
+              "Source": "Wellcome Trust"
+            }
+          ]
+        },
+        "Grant": {
+          "Funder": {
+            "Name": "Wellcome Trust",
+            "pubMedSearchTerm": "Wellcome Trust",
+            "FundRefID": "https://doi.org/10.13039/100010269"
+          },
+          "Id": "220540",
+          "Doi": "10.35802/220540",
+          "Alias": "220540",
+          "Title": "Wellcome Sanger Institute Quinquennial Review 2021-2026",
+          "Type": "Sanger Review",
+          "Stream": "Cross-Remit",
+          "StartDate": "2021-10-01",
+          "EndDate": "2026-09-30",
+          "Amount": {
+            "value": 342200000.0,
+            "Currency": "GBP"
+          }
+        },
+        "Institution": {
+          "Name": "Wellcome Sanger Institute",
+          "RORID": "05cy4wa09",
+          "RorOfficialName": "Wellcome Sanger Institute"
+        }
+      },
+      {
+        "Person": {
+          "FamilyName": "Kwiatkowski",
+          "GivenName": "Dominic",
+          "Initials": "D",
+          "Title": "Prof",
+          "Alias": [
+            {
+              "value": "-476198",
+              "Source": "MRC"
+            },
+            {
+              "value": "0000-0002-5023-0176",
+              "Source": "ORCID"
+            },
+            {
+              "value": "DAB27D2C-73AB-4088-BBA3-A49D01802AEC",
+              "Source": "Wellcome Trust"
+            }
+          ]
+        },
+        "Grant": {
+          "Funder": {
+            "Name": "Wellcome Trust",
+            "pubMedSearchTerm": "Wellcome Trust",
+            "FundRefID": "https://doi.org/10.13039/100010269"
+          },
+          "Id": "220540",
+          "Doi": "10.35802/220540",
+          "Alias": "220540",
+          "Title": "Wellcome Sanger Institute Quinquennial Review 2021-2026",
+          "Type": "Sanger Review",
+          "Stream": "Cross-Remit",
+          "StartDate": "2021-10-01",
+          "EndDate": "2026-09-30",
+          "Amount": {
+            "value": 342200000.0,
+            "Currency": "GBP"
+          }
+        },
+        "Institution": {
+          "Name": "University of Oxford",
+          "RORID": "052gg0110",
+          "RorOfficialName": "University of Oxford"
+        }
+      },
+      {
+        "Person": {
+          "FamilyName": "Stratton",
+          "GivenName": "Mike",
+          "Initials": "M",
+          "Title": "Professor",
+          "Alias": [
+            {
+              "value": "450425",
+              "Source": "CRUK"
+            },
+            {
+              "value": "NULL",
+              "Source": "ORCID"
+            },
+            {
+              "value": "AC6D91AA-872B-4451-8EF1-A49D0180BB0E",
+              "Source": "Wellcome Trust"
+            }
+          ]
+        },
+        "Grant": {
+          "Funder": {
+            "Name": "Wellcome Trust",
+            "pubMedSearchTerm": "Wellcome Trust",
+            "FundRefID": "https://doi.org/10.13039/100010269"
+          },
+          "Id": "220540",
+          "Doi": "10.35802/220540",
+          "Alias": "220540",
+          "Title": "Wellcome Sanger Institute Quinquennial Review 2021-2026",
+          "Type": "Sanger Review",
+          "Stream": "Cross-Remit",
+          "StartDate": "2021-10-01",
+          "EndDate": "2026-09-30",
+          "Amount": {
+            "value": 342200000.0,
+            "Currency": "GBP"
+          }
+        },
+        "Institution": {
+          "Name": "Wellcome Sanger Institute",
+          "RORID": "05cy4wa09",
+          "RorOfficialName": "Wellcome Sanger Institute"
+        }
+      },
+      {
+        "Person": {
+          "FamilyName": "Hurles",
+          "GivenName": "Matthew",
+          "Initials": "ME",
+          "Title": "Prof",
+          "Alias": {
+            "value": "CD4232B9-EF11-4BAC-B923-A49D016C680E",
+            "Source": "Wellcome Trust"
+          }
+        },
+        "Grant": {
+          "Funder": {
+            "Name": "Wellcome Trust",
+            "pubMedSearchTerm": "Wellcome Trust",
+            "FundRefID": "https://doi.org/10.13039/100010269"
+          },
+          "Id": "220540",
+          "Doi": "10.35802/220540",
+          "Alias": "220540",
+          "Title": "Wellcome Sanger Institute Quinquennial Review 2021-2026",
+          "Type": "Sanger Review",
+          "Stream": "Cross-Remit",
+          "StartDate": "2021-10-01",
+          "EndDate": "2026-09-30",
+          "Amount": {
+            "value": 342200000.0,
+            "Currency": "GBP"
+          }
+        },
+        "Institution": {
+          "Name": "Wellcome Sanger Institute",
+          "RORID": "05cy4wa09",
+          "RorOfficialName": "Wellcome Sanger Institute"
+        }
+      },
+      {
+        "Person": {
+          "FamilyName": "Teichmann",
+          "GivenName": "Sarah",
+          "Initials": "S",
+          "Title": "Professor",
+          "Alias": [
+            {
+              "value": "514061",
+              "Source": "CRUK"
+            },
+            {
+              "value": "-66862",
+              "Source": "MRC"
+            },
+            {
+              "value": "0000-0002-6294-6366",
+              "Source": "ORCID"
+            },
+            {
+              "value": "003Q5000008n7dHIAQ",
+              "Source": "Wellcome Trust"
+            }
+          ]
+        },
+        "Grant": {
+          "Funder": {
+            "Name": "Wellcome Trust",
+            "pubMedSearchTerm": "Wellcome Trust",
+            "FundRefID": "https://doi.org/10.13039/100010269"
+          },
+          "Id": "220540",
+          "Doi": "10.35802/220540",
+          "Alias": "220540",
+          "Title": "Wellcome Sanger Institute Quinquennial Review 2021-2026",
+          "Type": "Sanger Review",
+          "Stream": "Cross-Remit",
+          "StartDate": "2021-10-01",
+          "EndDate": "2026-09-30",
+          "Amount": {
+            "value": 342200000.0,
+            "Currency": "GBP"
+          }
+        },
+        "Institution": {
+          "Name": "Wellcome Sanger Institute",
+          "RORID": "05cy4wa09",
+          "RorOfficialName": "Wellcome Sanger Institute"
+        }
+      }
+    ]
+  }
+}

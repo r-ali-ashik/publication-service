@@ -1,0 +1,288 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "EXT_ID:40998690 SRC:MED",
+    "internalQuery": "EXT_ID:40998690 SRC:MED",
+    "resultType": "CORE",
+    "cursorMark": "%2A",
+    "pageSize": 1,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "40998690",
+        "source": "MED",
+        "pmid": "40998690",
+        "pmcid": "PMC12664565",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC12664565"
+          ]
+        },
+        "doi": "10.1016/j.neurot.2025.e00755",
+        "title": "Black gas, bright future: H&lt;sub&gt;2&lt;/sub&gt;S based therapeutics for neurodegenerative disorders.",
+        "authorString": "Morris JL, Lee JJ, Morris RE, Miljkovic JL.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Morris JL",
+              "firstName": "Jordan L",
+              "lastName": "Morris",
+              "initials": "JL",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "MRC Mitochondrial Biology Unit, Keith Peters Building, Cambridge Biomedical Campus, University of Cambridge, CB2 0XY, UK; Awen Oncology Ltd. Menai Science Park, Anglesey, LL60 6AG, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lee JJ",
+              "firstName": "Jordan J",
+              "lastName": "Lee",
+              "initials": "JJ",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0008-6426-4896"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "MRC Mitochondrial Biology Unit, Keith Peters Building, Cambridge Biomedical Campus, University of Cambridge, CB2 0XY, UK; Department of Medicine, University of Cambridge, Addenbrookes Hospital, Hills Road, Cambridge CB2 0QQ, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Morris RE",
+              "firstName": "Russell E",
+              "lastName": "Morris",
+              "initials": "RE",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "EaStCHEM School of Chemistry, University of St Andrews, St Andrews, KY16 9ST, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Miljkovic JL",
+              "firstName": "Jan Lj",
+              "lastName": "Miljkovic",
+              "initials": "JL",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1910-9677"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "MRC Mitochondrial Biology Unit, Keith Peters Building, Cambridge Biomedical Campus, University of Cambridge, CB2 0XY, UK. Electronic address: jm2277@cam.ac.uk."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1910-9677"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0008-6426-4896"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "6",
+          "volume": "22",
+          "journalIssueId": 4051631,
+          "dateOfPublication": "2025 Oct",
+          "monthOfPublication": 10,
+          "yearOfPublication": 2025,
+          "printPublicationDate": "2025-10-01",
+          "journal": {
+            "title": "Neurotherapeutics : the journal of the American Society for Experimental NeuroTherapeutics",
+            "medlineAbbreviation": "Neurotherapeutics",
+            "essn": "1878-7479",
+            "issn": "1933-7213",
+            "isoabbreviation": "Neurotherapeutics",
+            "nlmid": "101290381"
+          }
+        },
+        "pubYear": "2025",
+        "pageInfo": "e00755",
+        "abstractText": "From shaping Earth's earliest anoxic seas to quietly orchestrating cellular life today, hydrogen sulfide (H<sub>2</sub>S) has journeyed from ancient toxin to modern therapeutic candidate. Once abundant in Earth's primordial environment, H<sub>2</sub>S has reemerged as a critical endogenous gasotransmitter in modern biology. Within the central nervous system, H<sub>2</sub>S regulates redox homeostasis, mitochondrial bioenergetics, inflammatory signalling, and neuronal excitability. A key mechanism involves post-translational modification of protein cysteine residues (persulfidation), reactions with metal centres, and scavenging of reactive oxygen and nitrogen species, thereby influencing diverse cellular processes. Dysregulation of H<sub>2</sub>S metabolism, whether deficient or excessive, is increasingly implicated in neurodegenerative diseases such as Alzheimer's, Parkinson's, Huntington's disease, Down syndrome, and in stroke and traumatic brain injury. This review focuses on neuronal aspects of H<sub>2</sub>S biology and therapeutic relevance in these conditions. Restoration of H<sub>2</sub>S signalling in preclinical models improves cognitive and motor function, reduces neuropathology, and preserves mitochondrial integrity. Therapeutic innovation has produced a variety of H<sub>2</sub>S donors, including slow-releasing compounds, organelle-targeted agents, and emerging nanomaterial platforms such as polymer-based and metal-organic frameworks for precision CNS delivery. Natural compounds such as ergothioneine, a sulfur-containing antioxidant, are also gaining attention as potential modulators of endogenous H<sub>2</sub>S pathways. Future directions include integration of H<sub>2</sub>S therapies with genetic targeting tools and elucidation of their interactions with other gasotransmitters and gut-brain axis signalling. Although clinical trials remain limited, the convergence of donor chemistry, molecular biology, and delivery technologies positions H<sub>2</sub>S-based therapeutics as a promising frontier for treating neurodegeneration and acute neural injuries.",
+        "affiliation": "MRC Mitochondrial Biology Unit, Keith Peters Building, Cambridge Biomedical Campus, University of Cambridge, CB2 0XY, UK; Awen Oncology Ltd. Menai Science Park, Anglesey, LL60 6AG, UK.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "grantId": "220257/Z/20/Z.",
+              "agency": "Wellcome Trust",
+              "acronym": "WT",
+              "orderIn": 0
+            },
+            {
+              "grantId": "220257/Z/20/Z",
+              "agency": "Wellcome Trust",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neurodegenerative Diseases",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "DT",
+                    "qualifierName": "drug therapy",
+                    "majorTopic_YN": "N"
+                  },
+                  {
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Hydrogen Sulfide",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism",
+                    "majorTopic_YN": "N"
+                  },
+                  {
+                    "abbreviation": "TU",
+                    "qualifierName": "therapeutic use",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Redox Signaling",
+            "Neurotherapeutics",
+            "Gasotransmitters",
+            "Protein Persulfidation",
+            "Neurodegeneratio",
+            "Hydrogen Sulfide (H\u2082s)"
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Hydrogen Sulfide",
+              "registryNumber": "YY9FVM7NSN"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.neurot.2025.e00755"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12664565"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC12664565?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "citedByCount": 2,
+        "hasData": "Y",
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasLabsLinks": "N",
+        "license": "cc by",
+        "hasEvaluations": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "nct",
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2025-11-19",
+        "dateOfCreation": "2025-09-25",
+        "firstIndexDate": "2025-09-27",
+        "fullTextReceivedDate": "2025-12-23",
+        "dateOfRevision": "2025-12-02",
+        "electronicPublicationDate": "2025-09-24",
+        "firstPublicationDate": "2025-09-24"
+      }
+    ]
+  }
+}

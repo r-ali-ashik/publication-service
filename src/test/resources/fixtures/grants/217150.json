@@ -1,0 +1,64 @@
+{
+  "HitCount": "1",
+  "Request": {
+    "Query": "gid:217150",
+    "ResultType": "Core",
+    "Page": "1"
+  },
+  "RecordList": {
+    "Record": {
+      "Person": {
+        "FamilyName": "RIHEL",
+        "GivenName": "Jason",
+        "Initials": "J",
+        "Title": "Prof",
+        "Alias": [
+          {
+            "value": "0000-0003-4067-2066",
+            "Source": "ORCID"
+          },
+          {
+            "value": "109DDC33-739F-4A51-A8A6-A49D017660BC",
+            "Source": "Wellcome Trust"
+          }
+        ]
+      },
+      "Grant": {
+        "Funder": {
+          "Name": "Wellcome Trust",
+          "pubMedSearchTerm": "Wellcome Trust",
+          "FundRefID": "https://doi.org/10.13039/100010269"
+        },
+        "Id": "217150",
+        "Doi": "10.35802/217150",
+        "Alias": "217150",
+        "Title": "Mapping the Genes and Neurons that Regulate Sleep Homeostasis",
+        "Abstract": [
+          {
+            "value": "Although sleep is highly conserved and has a major impact on human health, the genetic and neuronal mechanisms that regulate the timing and amount of sleep remain poorly resolved. From a combination of whole-brain activity mapping, targeted gene editing, and behavioural analysis, we have discovered that neurons in the zebrafish preoptic area that express the neuropeptide Galanin become activated during rebound sleep and that proper sleep homeostasis requires functional Galanin. We will now use RNA sequencing, pharmacology, and mutant analysis to dissect the signals that converge onto Galanin-mediated sleep homeostasis. Second, we will leverage the optical translucency of the zebrafish brain and genetically encoded calcium indicators to image Galanin neurons\u2019 activity in relation to known wake-promoting circuits, such as Hypocretin and Noradrenaline neurons, in vivo. Finally, we will use chemogenetic tools to manipulate the activity of Galanin neurons during and after normal and homeostatic rebound sleep to elucidate the functional role these neurons play in sleep regulation.",
+            "Language": "en",
+            "Type": "scientific"
+          },
+          {
+            "value": "Although we spend a third of our lives asleep, how and why the brain switches off at night remains one of the great mysteries of science. Especially unclear are the mechanisms that trigger increases in sleep pressure, which is the increased drive to sleep after periods of prolonged wakefulness. Since sleep is nearly universal in the animal kingdom, we can use simpler organisms like the zebrafish to identify the signals that drive sleep pressure and map where these signals are read out in the brain. First, we will generate genetically altered zebrafish that have deficits in their response to sleep deprivation. Second, we will take advantage of the optical translucency of the larval zebrafish brain to watch brain activity during changes in sleep pressure. As many people suffer adverse health consequences from poor sleep, any advance in our basic understanding of how sleep works could ultimately have a clinical impact.",
+            "Language": "en",
+            "Type": "lay"
+          }
+        ],
+        "Type": "Investigator Award in Science",
+        "Stream": "Cellular and Molecular Neuroscience",
+        "StartDate": "2019-10-01",
+        "EndDate": "2024-10-01",
+        "Amount": {
+          "value": 1647968.0,
+          "Currency": "GBP"
+        }
+      },
+      "Institution": {
+        "Name": "University College London",
+        "RORID": "02jx3x895",
+        "RorOfficialName": "University College London"
+      }
+    }
+  }
+}

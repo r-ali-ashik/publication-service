@@ -1,0 +1,123 @@
+{
+  "HitCount": "2",
+  "Request": {
+    "Query": "gid:10748",
+    "ResultType": "Core",
+    "Page": "1"
+  },
+  "RecordList": {
+    "Record": [
+      {
+        "Person": {
+          "FamilyName": "Bates",
+          "GivenName": "Paul",
+          "Initials": "P",
+          "Title": "Dr",
+          "Alias": [
+            {
+              "value": "457384",
+              "Source": "CRUK"
+            },
+            {
+              "value": "0000-0003-0621-0925",
+              "Source": "ORCID"
+            }
+          ]
+        },
+        "Grant": {
+          "Funder": {
+            "Name": "Cancer Research UK",
+            "pubMedSearchTerm": "Cancer Research UK",
+            "FundRefID": "https://doi.org/10.13039/501100000289"
+          },
+          "Id": "10748",
+          "Alias": [
+            "10748",
+            "A10748"
+          ],
+          "Title": "Biomolecular Modelling Laboratory",
+          "Abstract": [
+            {
+              "value": "Malignant melanoma is the most lethal form of skin cancer claiming over 2000 patients lives per year in the UK. It is the distant metastases that are lethal, not the primary tumour, and once the cancer has spread to the liver, lungs or brain prognosis is very poor. Melanomas in the skin spread first to the lymphatic system, then the lymph nodes, and from there through the blood stream to distant sites. To do so the tumours evolve mechanisms to recognise their target cell type, the endothelial cells of the lymphatic and blood capillaries. They do this by expressing receptors on their surface that they use to recognise secreted chemokines from specific endothelial cells. Two of the most powerful endothelial secreted chemokines for melanoma cells are CCL21, expressed by lymphatic endothelial cells, and CXCL12 expressed by endothelial cells of the lung, liver, brain, etc - the sites that melanomas seed to. Antibodies to CCL21 can prevent growth of melanoma cells toward lymphatic endothelial cells and blocking the receptor for CXCL12 in cancer cells is being developed as a therapy for metastatic melanoma. We have developed a protein that contains a high affinity binding domain to CCL21, and which inhibits CCL21 mediated migration of tumour cells into lymphatics. We have now identified that this protein, termed Chemotrap-1 also binds CXCL12, (but not CCL2, CCL11, CCL19 or CCL20), and blocks metastasis of melanoma cells that express CCR7 and CXCR4, the receptors for both CCL21 and CXCL12, respectively. This project is designed to determine the affinity, and specificity of chemotrap to other chemokines, improve the affinity by site directed mutagenesis, determine the half life of chemotrap in animals and its efficacy in animal models of melanoma metastasis. At the end of the project, if successful it should lead to a compound ready to move into the clinical arena through licensing to biotech or pharmaceutical companies.",
+              "Language": "en",
+              "Type": "scientific"
+            },
+            {
+              "value": "In this group we study fundamental and challenging problems in both structural and systems biology; in particular, how macromolecules interact at the atomic level to facilitate cellular events. Much of the work involves the design of novel computer algorithms that are based upon the principles of physics and evolutionary biology. Outputs from these algorithms are often displayed along a time course, indicating, for example, how macromolecules diffuse and interact in the cytosol and how cancer cells migrate through the extracellular matrix. A structural systems biology approach for quantifying the systemic consequences of missense mutations in proteins Gauging the systemic effects of non-synonymous single nucleotide polymorphisms (nsSNPs) is an important topic in the pursuit of personalized medicine. However, it is a non-trivial task to understand how a change at the protein structure level eventually affects a cell\u2019s behaviour. This isbecause complex information, at both the protein and pathway level, has to be integrated. With respect to the fact that the idea of integrating both protein and pathway dynamics to estimate the systemic impact of missense mutations in proteins remains predominantly unexplored, we investigate the practicality of this approach by formulating mathematical models, combined with experimental data, to study missense mutations.",
+              "Language": "en",
+              "Type": "lay"
+            }
+          ],
+          "Type": "Scientific Executive Board - Institutes",
+          "Stream": "Scientific Executive Board",
+          "StartDate": "2009-11-01",
+          "EndDate": "2014-10-31"
+        },
+        "Institution": {
+          "Name": "Cancer Research UK London Research Institute",
+          "RORID": "04tnbqb63",
+          "RorOfficialName": "The Francis Crick Institute"
+        }
+      },
+      {
+        "Person": {
+          "FamilyName": "Chinnery",
+          "GivenName": "Patrick F.",
+          "Initials": "PF",
+          "Title": "Prof",
+          "Alias": [
+            {
+              "value": "-170988",
+              "Source": "MRC"
+            },
+            {
+              "value": "0000-0002-7065-6617",
+              "Source": "ORCID"
+            },
+            {
+              "value": "EF86A4AB-D765-4C21-9D08-A49D0180CA6E",
+              "Source": "Wellcome Trust"
+            }
+          ]
+        },
+        "Grant": {
+          "Funder": {
+            "Name": "Medical Research Council",
+            "pubMedSearchTerm": "Medical Research Council",
+            "FundRefID": "https://doi.org/10.13039/501100000265"
+          },
+          "Id": "MC_UU_00028/7",
+          "Alias": [
+            "MC_UU_00028/7",
+            "10748"
+          ],
+          "Title": "Mitochondrial genomics in human health and diseases. (How variation in nuclear and mitochondrial DNA causes rare mitochondrial diseases and common late-onset human disorders)",
+          "Abstract": [
+            {
+              "value": "My laboratory research group is primarily interested in mixed populations of mitochondrial DNA (mtDNA heteroplasmy) \u2013 how it arises in cells, how the proportion of mutated mtDNA varies between cells in one organ, how it changes over time, and how high levels cause disease \u2013 including through interactions with the nuclear genome. This is important, because the level of heteroplasmy is the main factor determining disease severity in patients with genetic mitochondrial diseases, and in common disorders such as Parkinson\u2019s disease where mtDNA mutations play a role. We are tackling this in three ways: (i) Defining the genetic and cell biological mechanisms underpinning transmission of mtDNA heteroplasmy down the maternal line, including the germ-line genetic bottleneck. (ii) Understanding the tissue segregation of mtDNA heteroplasmy during development and throughout life. (iii) Understanding the dynamics of somatic mtDNA mutations which arise during the life course. Our approaches use cell and animal models, human tissue, high-throughput single cell sequencing, functional genomics, super-resolution imaging, mathematical, statistical and computational techniques. I also lead a clinical translational research team based in the Department of Clinical Neurosciences which focusses on: (i) Advancing our ability to diagnose mitochondrial disorders using whole genome sequencing, systematised phenotyping and other \u2018omic technologies. (ii) Experimental medicine and early phase clinical trials in mitochondrial disorders.",
+              "Language": "en",
+              "Type": "scientific"
+            },
+            {
+              "value": "Mitochondrial diseases affect ~1 in 4300 people, cause major disability and mortality, and currently have no treatment. We are using genetic and cell biology methods to define new genes responsible for mitochondrial disorders, and to understand how they affect different organs in the body in different ways. We are interested in two key mechanisms: how genetic mutations of mitochondrial DNA (mtDNA) are inherited, how they are distributed throughout the body, and how mitochondria communicate with the cell nucleus. Our aim is to develop new treatments for these disorders, and ultimately to prevent these diseases from occurring.",
+              "Language": "en",
+              "Type": "lay"
+            }
+          ],
+          "Type": "Unit",
+          "Stream": "Unit - University Unit",
+          "StartDate": "2022-04-01",
+          "EndDate": "2027-03-31",
+          "Amount": {
+            "value": 1630000.0,
+            "Currency": "GBP"
+          }
+        },
+        "Institution": {
+          "Name": "UNIVERSITY OF CAMBRIDGE",
+          "RORID": "ror.org/013meh722"
+        }
+      }
+    ]
+  }
+}

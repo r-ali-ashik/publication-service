@@ -1,0 +1,216 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "EXT_ID:PPR1294361 SRC:PPR",
+    "internalQuery": "EXT_ID:PPR1294361 SRC:PPR",
+    "resultType": "CORE",
+    "cursorMark": "%2A",
+    "pageSize": 1,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "PPR1294361",
+        "source": "PPR",
+        "doi": "10.12688/wellcomeopenres.27232.1",
+        "title": "The chromosomal genome sequence of the spiny sea fan, Muricea muricata (Pallas, 1766) (Malacalcyonacea: Plexauridae) and its associated microbial metagenome sequences",
+        "authorString": "Prada C, Lopez JV, Jones N, Pruzinsky N, Oatley G, Sinclair E, Aunin E, Gettle N, Santos C, Paulini M, Niu H, McKenna V, O\u2019Brien R, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, EBI Aquatic Symbiosis Genomics Data Portal Team, Aquatic Symbiosis Genomics Project Leadership.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Prada C",
+              "firstName": "Carlos",
+              "lastName": "Prada",
+              "initials": "C"
+            },
+            {
+              "fullName": "Lopez JV",
+              "firstName": "Jose Victor",
+              "lastName": "Lopez",
+              "initials": "JV"
+            },
+            {
+              "fullName": "Jones N",
+              "firstName": "Nicholas",
+              "lastName": "Jones",
+              "initials": "N"
+            },
+            {
+              "fullName": "Pruzinsky N",
+              "firstName": "Nina",
+              "lastName": "Pruzinsky",
+              "initials": "N"
+            },
+            {
+              "fullName": "Oatley G",
+              "firstName": "Graeme",
+              "lastName": "Oatley",
+              "initials": "G"
+            },
+            {
+              "fullName": "Sinclair E",
+              "firstName": "Elizabeth",
+              "lastName": "Sinclair",
+              "initials": "E"
+            },
+            {
+              "fullName": "Aunin E",
+              "firstName": "Eerik",
+              "lastName": "Aunin",
+              "initials": "E"
+            },
+            {
+              "fullName": "Gettle N",
+              "firstName": "Noah",
+              "lastName": "Gettle",
+              "initials": "N",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-3407-4086"
+              }
+            },
+            {
+              "fullName": "Santos C",
+              "firstName": "Camilla",
+              "lastName": "Santos",
+              "initials": "C"
+            },
+            {
+              "fullName": "Paulini M",
+              "firstName": "Michael",
+              "lastName": "Paulini",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6968-2340"
+              }
+            },
+            {
+              "fullName": "Niu H",
+              "firstName": "Haoyu",
+              "lastName": "Niu",
+              "initials": "H"
+            },
+            {
+              "fullName": "McKenna V",
+              "firstName": "Victoria",
+              "lastName": "McKenna",
+              "initials": "V"
+            },
+            {
+              "fullName": "O\u2019Brien R",
+              "firstName": "Rebecca",
+              "lastName": "O\u2019Brien",
+              "initials": "R"
+            },
+            {
+              "collectiveName": "Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team"
+            },
+            {
+              "collectiveName": "Wellcome Sanger Institute Scientific Operations: Sequencing Operations"
+            },
+            {
+              "collectiveName": "Wellcome Sanger Institute Tree of Life Core Informatics team"
+            },
+            {
+              "collectiveName": "EBI Aquatic Symbiosis Genomics Data Portal Team"
+            },
+            {
+              "collectiveName": "Aquatic Symbiosis Genomics Project Leadership"
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6968-2340"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-3407-4086"
+            }
+          ]
+        },
+        "pubYear": "2026",
+        "abstractText": "We present a genome assembly from a  Muricea muricata specimen (spiny sea fan; Cnidaria; Anthozoa; Malacalcyonacea; Plexauridae). The genome sequence has a total length of 453.40 megabases. Most of the assembly (98.45%) is scaffolded into 16 chromosomal pseudomolecules. The mitochondrial genome has also been assembled, with a length of 19.29 kilobases. Gene annotation of this assembly by Ensembl identified 52 164 protein-coding genes. From the metagenome data, we recovered five bins, of which three were high-quality MAGs.",
+        "pubTypeList": {
+          "pubType": [
+            "Preprint"
+          ]
+        },
+        "bookOrReportDetails": {
+          "publisher": "Wellcome Open Res",
+          "yearOfPublication": 2026
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "grantId": "GBMF8897",
+              "agency": "Gordon and Betty Moore Foundation",
+              "orderIn": 0
+            },
+            {
+              "grantId": "220540",
+              "agency": "Wellcome Trust",
+              "acronym": "WT",
+              "orderIn": 0
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Free",
+              "availabilityCode": "F",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.12688/wellcomeopenres.27232.1"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "citedByCount": 0,
+        "hasData": "N",
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasLabsLinks": "N",
+        "license": "cc by",
+        "versionList": {
+          "version": [
+            {
+              "id": "PPR1294361",
+              "source": "PPR",
+              "firstPublishDate": "2026-08-08",
+              "versionNumber": 1,
+              "pubTypeList": {
+                "pubType": [
+                  "preprint"
+                ]
+              },
+              "hasEvaluations": "N"
+            }
+          ]
+        },
+        "versionNumber": 1,
+        "hasEvaluations": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCreation": "2026-08-09",
+        "firstIndexDate": "2026-08-09",
+        "firstPublicationDate": "2026-08-08"
+      }
+    ]
+  }
+}

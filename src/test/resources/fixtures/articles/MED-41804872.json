@@ -1,0 +1,308 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "EXT_ID:41804872 SRC:MED",
+    "internalQuery": "EXT_ID:41804872 SRC:MED",
+    "resultType": "CORE",
+    "cursorMark": "%2A",
+    "pageSize": 1,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "41804872",
+        "source": "MED",
+        "pmid": "41804872",
+        "pmcid": "PMC13050203",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC13050203"
+          ]
+        },
+        "doi": "10.1093/genetics/iyag027",
+        "title": "Modeling diseases of aging in larval zebrafish, a paradoxical yet powerful strategy.",
+        "authorString": "\u00d6zcan GG, Rihel J.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "\u00d6zcan GG",
+              "firstName": "G\u00fcliz G\u00fcrel",
+              "lastName": "\u00d6zcan",
+              "initials": "GG",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-0519-8733"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cell and Developmental Biology, University College London, London WC1E 6BT, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Rihel J",
+              "firstName": "Jason",
+              "lastName": "Rihel",
+              "initials": "J",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-4067-2066"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Cell and Developmental Biology, University College London, London WC1E 6BT, United Kingdom."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0003-0519-8733"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-4067-2066"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "altmetrics",
+            "related_data",
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "4",
+          "volume": "232",
+          "journalIssueId": 4170910,
+          "dateOfPublication": "2026 Apr",
+          "monthOfPublication": 4,
+          "yearOfPublication": 2026,
+          "printPublicationDate": "2026-04-01",
+          "journal": {
+            "title": "Genetics",
+            "medlineAbbreviation": "Genetics",
+            "isoabbreviation": "Genetics",
+            "issn": "0016-6731",
+            "nlmid": "0374636",
+            "essn": "1943-2631"
+          }
+        },
+        "pubYear": "2026",
+        "pageInfo": "iyag027",
+        "abstractText": "Neurodegenerative diseases are a set of devastating medical conditions in which neuronal loss associated with the aggregation of toxic proteins leads to progressive cognitive impairment. These diseases are usually modeled in animals by mimicking late disease stages through genetic modifications that aggressively accumulate proteins that damage the brain. However, these diseases typically unfold over decades, and disease-associated genes are known to have important, but understudied, biological functions in early life stages. To address this research gap, we suggest that the larval zebrafish, which has conserved orthologs of most neurodegeneration-linked genes, is an excellent model to examine early mechanisms that set the stage for disease progression, such as altered neuronal function, synaptic re-wiring, and proteostasis. We propose a systematic genetic modeling and phenotyping pipeline in zebrafish that integrates CRISPR editing, high-throughput behavioral assays, brain-wide activity mapping, and pharmacological screens to capture neurodegenerative disease-related changes that occur well before clinical disease emerges. Studying diseases of aging in larval zebrafish may sound paradoxical; however, by uncovering cellular dysfunction at the earliest stages of disease in a living vertebrate brain, this approach could identify critical therapeutic targets at timepoints before degeneration becomes irreversible.",
+        "affiliation": "Department of Cell and Developmental Biology, University College London, London WC1E 6BT, United Kingdom.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "review-article",
+            "Review",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "grantId": "#217150/Z/19/Z",
+              "agency": "Wellcome Trust",
+              "orderIn": 0
+            },
+            {
+              "grantId": "217150/Z/19/Z",
+              "agency": "Wellcome Trust",
+              "orderIn": 0
+            },
+            {
+              "agency": "Alzheimer&apos;s Research",
+              "orderIn": 0
+            },
+            {
+              "agency": "Alzheimer's Research",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Brain",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Animals"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Zebrafish",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics",
+                    "majorTopic_YN": "N"
+                  },
+                  {
+                    "abbreviation": "GD",
+                    "qualifierName": "growth & development",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Neurodegenerative Diseases",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics",
+                    "majorTopic_YN": "N"
+                  },
+                  {
+                    "abbreviation": "PA",
+                    "qualifierName": "pathology",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Disease Models, Animal"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Aging",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Larva",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Zebrafish",
+            "Alzheimer's disease",
+            "Neurodegeneration",
+            "ALS",
+            "Parkinson's Disease",
+            "Behavioral Pharmacology",
+            "Genetic Disease Modeling",
+            "Brain-wide Activity Mapping",
+            "Behavioral Fingerprinting"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1093/genetics/iyag027"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13050203"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC13050203?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "citedByCount": 0,
+        "hasData": "Y",
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasLabsLinks": "Y",
+        "license": "cc by",
+        "hasEvaluations": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "doi"
+          ]
+        },
+        "dateOfCompletion": "2026-07-10",
+        "dateOfCreation": "2026-03-10",
+        "firstIndexDate": "2026-03-11",
+        "fullTextReceivedDate": "2026-04-05",
+        "dateOfRevision": "2026-08-13",
+        "firstPublicationDate": "2026-04-01"
+      }
+    ]
+  }
+}

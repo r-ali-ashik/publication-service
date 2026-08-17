@@ -1,0 +1,430 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "EXT_ID:38237203 SRC:MED",
+    "internalQuery": "EXT_ID:38237203 SRC:MED",
+    "resultType": "CORE",
+    "cursorMark": "%2A",
+    "pageSize": 1,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "38237203",
+        "source": "MED",
+        "pmid": "38237203",
+        "pmcid": "PMC10996997",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC10996997"
+          ]
+        },
+        "doi": "10.1016/j.jcrc.2024.154525",
+        "title": "Implementing an ICU registry in Ethiopia-Implications for critical care quality improvement.",
+        "authorString": "Sultan M, Zewdie A, Priyadarshani D, Hassen E, Tilahun M, Geremew T, Beane A, Haniffa R, Berenholtz SM, Checkley W, Hansoti B, Laytin AD.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Sultan M",
+              "firstName": "Menbeu",
+              "lastName": "Sultan",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "St. Paul's Hospital Millennium Medical Center, Addis Ababa, Ethiopia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zewdie A",
+              "firstName": "Ayalew",
+              "lastName": "Zewdie",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "St. Paul's Hospital Millennium Medical Center, Addis Ababa, Ethiopia; Addis Ababa Burn, Emergency and Trauma Hospital, Addis Ababa, Ethiopia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Priyadarshani D",
+              "firstName": "Dilanthi",
+              "lastName": "Priyadarshani",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Network for Improving Critical Care Systems and Training, Colombo, Sri Lanka. Electronic address: dilanthi@nicslk.com."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hassen E",
+              "firstName": "Ephrem",
+              "lastName": "Hassen",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "St. Paul's Hospital Millennium Medical Center, Addis Ababa, Ethiopia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tilahun M",
+              "firstName": "Melkamu",
+              "lastName": "Tilahun",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "St. Paul's Hospital Millennium Medical Center, Addis Ababa, Ethiopia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Geremew T",
+              "firstName": "Tigist",
+              "lastName": "Geremew",
+              "initials": "T",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Addis Ababa Burn, Emergency and Trauma Hospital, Addis Ababa, Ethiopia."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Beane A",
+              "firstName": "Abi",
+              "lastName": "Beane",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7046-1580"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Inflammation Research, University of Edinburgh, Scotland, UK. Electronic address: abi@nicslk.com."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Haniffa R",
+              "firstName": "Rashan",
+              "lastName": "Haniffa",
+              "initials": "R",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Inflammation Research, University of Edinburgh, Scotland, UK. Electronic address: rashan@nicslk.com."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Berenholtz SM",
+              "firstName": "Sean M",
+              "lastName": "Berenholtz",
+              "initials": "SM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Johns Hopkins University School of Medicine, Department of Anesthesia and Critical Care Medicine, Baltimore, MD, USA. Electronic address: sberenho@jhmi.edu."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Checkley W",
+              "firstName": "William",
+              "lastName": "Checkley",
+              "initials": "W",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1106-8812"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Johns Hopkins University School of Medicine, Department of Internal Medicine, Division of Pulmonary and Critical Care Medicine, Baltimore, MD, USA. Electronic address: wcheck1@jhmi.edu."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hansoti B",
+              "firstName": "Bhakti",
+              "lastName": "Hansoti",
+              "initials": "B",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Johns Hopkins University School of Medicine, Department of Emergency Medicine, Baltimore, MD, USA. Electronic address: bhansot1@jhmi.edu."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Laytin AD",
+              "firstName": "Adam D",
+              "lastName": "Laytin",
+              "initials": "AD",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Johns Hopkins University School of Medicine, Department of Anesthesia and Critical Care Medicine, Baltimore, MD, USA; Johns Hopkins University School of Medicine, Department of Emergency Medicine, Baltimore, MD, USA. Electronic address: alaytin1@jhmi.edu."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7046-1580"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-0149-8109"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1106-8812"
+            }
+          ]
+        },
+        "journalInfo": {
+          "volume": "81",
+          "journalIssueId": 3748423,
+          "dateOfPublication": "2024 Jun",
+          "monthOfPublication": 6,
+          "yearOfPublication": 2024,
+          "printPublicationDate": "2024-06-01",
+          "journal": {
+            "title": "Journal of critical care",
+            "medlineAbbreviation": "J Crit Care",
+            "isoabbreviation": "J Crit Care",
+            "nlmid": "8610642",
+            "essn": "1557-8615",
+            "issn": "0883-9441"
+          }
+        },
+        "pubYear": "2024",
+        "pageInfo": "154525",
+        "abstractText": "<h4>Purpose</h4>Intensive care units (ICUs) in low- and middle-income countries have high mortality rates, and clinical data are needed to guide quality improvement (QI) efforts. This study utilizes data from a validated ICU registry specially developed for resource-limited settings to identify evidence-based QI priorities for ICUs in Ethiopia.<h4>Materials and methods</h4>A retrospective cohort analysis of data from two tertiary referral hospital ICUs in Addis Ababa, Ethiopia from July 2021-June 2022 was conducted to describe casemix, complications and outcomes and identify features associated with ICU mortality.<h4>Results</h4>Among 496 patients, ICU mortality was 35.3%. The most common reasons for ICU admission were respiratory failure (24.0%), major head injury (17.5%) and sepsis/septic shock (13.3%). Complications occurred in 41.0% of patients. ICU mortality was higher among patients with respiratory failure (46.2%), sepsis (66.7%) and vasopressor requirements (70.5%), those admitted from the hospital ward (64.7%), and those experiencing major complications in the ICU (62.3%).<h4>Conclusions</h4>In this study, ICU mortality was high, and complications were common and associated with increased mortality. ICU registries are invaluable tools to understand local casemix and clinical outcomes, especially in resource-limited settings. These findings provide a foundation for QI efforts and a baseline to evaluate their impact.",
+        "affiliation": "St. Paul's Hospital Millennium Medical Center, Addis Ababa, Ethiopia.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Research Support, Non-U.S. Gov't",
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "grantId": "224048/Z/21/Z",
+              "agency": "Wellcome Trust",
+              "orderIn": 0
+            },
+            {
+              "agency": "Wellcome Trust",
+              "acronym": "WT_",
+              "orderIn": 0
+            },
+            {
+              "agency": "The Johns Hopkins University School of Medicine",
+              "orderIn": 0
+            },
+            {
+              "grantId": "MR/V030884/1",
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "orderIn": 0
+            },
+            {
+              "grantId": "224048/Z/21/Z.",
+              "agency": "Wellcome Trust",
+              "acronym": "WT",
+              "orderIn": 0
+            },
+            {
+              "grantId": "MR/V030884/1",
+              "agency": "UK Research and Innovation",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Sepsis",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "EP",
+                    "qualifierName": "epidemiology",
+                    "majorTopic_YN": "N"
+                  },
+                  {
+                    "abbreviation": "TH",
+                    "qualifierName": "therapy",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Shock, Septic"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Respiratory Insufficiency"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Critical Care"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Registries"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Hospital Mortality"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Retrospective Studies"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Intensive Care Units"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Ethiopia",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "EP",
+                    "qualifierName": "epidemiology",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Quality Improvement"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Africa",
+            "Quality improvement",
+            "Complications",
+            "intensive care unit",
+            "Critical Care",
+            "Outcomes Research",
+            "Resource-limited Setting",
+            "Low- And Middle-income Countries",
+            "Icu Registry"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "doi",
+              "site": "Unpaywall",
+              "url": "https://doi.org/10.1016/j.jcrc.2024.154525"
+            },
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1016/j.jcrc.2024.154525"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10996997"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC10996997?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "citedByCount": 3,
+        "hasData": "Y",
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasLabsLinks": "N",
+        "license": "cc by",
+        "hasEvaluations": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2024-04-03",
+        "dateOfCreation": "2024-01-18",
+        "firstIndexDate": "2024-01-19",
+        "fullTextReceivedDate": "2024-06-03",
+        "dateOfRevision": "2025-05-30",
+        "electronicPublicationDate": "2024-01-18",
+        "firstPublicationDate": "2024-01-18",
+        "embargoDate": "2024-06-01"
+      }
+    ]
+  }
+}

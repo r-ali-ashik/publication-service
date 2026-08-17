@@ -1,0 +1,457 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "EXT_ID:38356864 SRC:MED",
+    "internalQuery": "EXT_ID:38356864 SRC:MED",
+    "resultType": "CORE",
+    "cursorMark": "%2A",
+    "pageSize": 1,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "38356864",
+        "source": "MED",
+        "pmid": "38356864",
+        "pmcid": "PMC7615640",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC7615640"
+          ]
+        },
+        "doi": "10.1097/cce.0000000000001036",
+        "title": "EPidemiology, clinical characteristics and Outcomes of 4546 adult admissions to high-dependency and intensive care units in Kenya (EPOK): a multicentre registry-based observational study.",
+        "authorString": "Njoki C, Simiyu N, Kaddu R, Mwangi W, Sulemanji D, Oduor P, Dona DG, Otieno D, Abonyo TT, Wangeci P, Kabanya T, Mutuku S, Kioko A, Muthoni J, Kamau PM, Beane A, Haniffa R, Dondorp A, Misango D, Pisani L, Waweru-Siika W.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Njoki C",
+              "firstName": "Carolyne",
+              "lastName": "Njoki",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesia, Aga Khan University, Nairobi, Kenya."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Simiyu N",
+              "firstName": "Nabukwangwa",
+              "lastName": "Simiyu",
+              "initials": "N",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesia and Intensive Care, Kisii Hospital, Kisii, Kenya."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kaddu R",
+              "firstName": "Ronnie",
+              "lastName": "Kaddu",
+              "initials": "R",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Intensive Care Unit, Aga Khan Mombasa Hospital (AKM), Mombasa, Kenya."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mwangi W",
+              "firstName": "Wambui",
+              "lastName": "Mwangi",
+              "initials": "W",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Intensive Care Unit, Nyeri County Hospital, Nyeri, Kenya."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sulemanji D",
+              "firstName": "Demet",
+              "lastName": "Sulemanji",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesia and Intensive Care, MP Shah Hospital, Nairobi, Kenya."
+                  },
+                  {
+                    "affiliation": "Department of Anesthesia, Aga Khan University, Nairobi, Kenya."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Oduor P",
+              "firstName": "Peter",
+              "lastName": "Oduor",
+              "initials": "P",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesia and Intensive Care, Nakuru referral Hospital, Nakuru, Kenya."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Dona DG",
+              "firstName": "Dilanthi Gamage",
+              "lastName": "Dona",
+              "initials": "DG",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Nat Intensive Care Surveillance-MORU, Colombo, Sri Lanka."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Otieno D",
+              "firstName": "Dorothy",
+              "lastName": "Otieno",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Critical Care Society of Kenya, Nairobi, Kenya."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Abonyo TT",
+              "firstName": "Teddy Thaddeus",
+              "lastName": "Abonyo",
+              "initials": "TT",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesia, Aga Khan University, Nairobi, Kenya."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Wangeci P",
+              "firstName": "Patricia",
+              "lastName": "Wangeci",
+              "initials": "P",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesia and Intensive Care, Nakuru referral Hospital, Nakuru, Kenya."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kabanya T",
+              "firstName": "Thomas",
+              "lastName": "Kabanya",
+              "initials": "T",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Intensive Care Unit, Nyeri County Hospital, Nyeri, Kenya."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Mutuku S",
+              "firstName": "Selina",
+              "lastName": "Mutuku",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Intensive Care Unit, Aga Khan Mombasa Hospital (AKM), Mombasa, Kenya."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kioko A",
+              "firstName": "Annastacia",
+              "lastName": "Kioko",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesia and Intensive Care, Kisii Hospital, Kisii, Kenya."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Muthoni J",
+              "firstName": "Joy",
+              "lastName": "Muthoni",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Intensive Care Unit, Aga Khan Mombasa Hospital (AKM), Mombasa, Kenya."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kamau PM",
+              "firstName": "Peter Mburu",
+              "lastName": "Kamau",
+              "initials": "PM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesia and Intensive Care, MP Shah Hospital, Nairobi, Kenya."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Beane A",
+              "firstName": "Abigail",
+              "lastName": "Beane",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Nat Intensive Care Surveillance-MORU, Colombo, Sri Lanka."
+                  },
+                  {
+                    "affiliation": "Critical Care Society of Kenya, Nairobi, Kenya."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Haniffa R",
+              "firstName": "Rashan",
+              "lastName": "Haniffa",
+              "initials": "R",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Nat Intensive Care Surveillance-MORU, Colombo, Sri Lanka."
+                  },
+                  {
+                    "affiliation": "Mahidol Oxford Tropical Research Unit, Bangkok, Thailand."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Dondorp A",
+              "firstName": "Arjen",
+              "lastName": "Dondorp",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Mahidol Oxford Tropical Research Unit, Bangkok, Thailand."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Misango D",
+              "firstName": "David",
+              "lastName": "Misango",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesia, Aga Khan University, Nairobi, Kenya."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Pisani L",
+              "firstName": "Luigi",
+              "lastName": "Pisani",
+              "initials": "L",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7177-3594"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Mahidol Oxford Tropical Research Unit, Bangkok, Thailand."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Waweru-Siika W",
+              "firstName": "Wangari",
+              "lastName": "Waweru-Siika",
+              "initials": "W",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Anesthesia, Aga Khan University, Nairobi, Kenya."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7177-3594"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-2303-3337"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-4058-7670"
+            }
+          ]
+        },
+        "dataLinksTagsList": {
+          "dataLinkstag": [
+            "supporting_data"
+          ]
+        },
+        "journalInfo": {
+          "issue": "2",
+          "volume": "6",
+          "journalIssueId": 3703780,
+          "dateOfPublication": "2024 Feb",
+          "monthOfPublication": 2,
+          "yearOfPublication": 2024,
+          "printPublicationDate": "2024-02-01",
+          "journal": {
+            "title": "Critical care explorations",
+            "medlineAbbreviation": "Crit Care Explor",
+            "isoabbreviation": "Crit Care Explor",
+            "nlmid": "101746347",
+            "essn": "2639-8028",
+            "issn": "2639-8028"
+          }
+        },
+        "pubYear": "2024",
+        "pageInfo": "e1036",
+        "abstractText": "<h4>Objective</h4>to describe clinical, management and outcome features of critically ill patients admitted to intensive care units (ICUs) and high dependency units (HDUs) in Kenya.<h4>Design</h4>prospective registry-based observational study.<h4>Setting</h4>three HDUs and eight ICUs in Kenya.<h4>Patients</h4>consecutive adult patients admitted between January 2021 and June 2022.<h4>Interventions</h4>none.<h4>Measurements and main results</h4>data was entered in a cloud based platform using a common data model. Study endpoints included case mix variables, management features and patient centred outcomes. Patients with Coronavirus disease 2019 (COVID-19) were reported separately. Of the 3892/4546 patients without COVID-19, 2445 patients (62.8%) were from HDUs and 1447 (37.2%) from ICUs. Patients had a median age of 53 years (interquartile range [IQR] 38-68), with HDU patients being older but with a lower severity (APACHE II 6 [3-9] in HDUs vs 12 [7-17] in ICUs; p<0.001). One out of four patients were postoperative with 604 (63.4%) receiving emergency surgery. Readmission rate was 4.8%. Hypertension and diabetes were prevalent comorbidities, with a 4.0% HIV/AIDS rate. Invasive mechanical ventilation (IMV) was applied in 3.4% in HDUs vs. 47.6% in ICUs (P<0.001), with a duration of 7 days (IQR 3-21). There was a similar use of renal replacement therapy (4.0% vs. 4.7%; P<0.001). Vasopressor use was infrequent while half of patients received antibiotics. Average length of stay was 2 days (IQR 1-5). Crude HDU mortality rate was 6.5% in HDUs versus 30.5% in the ICUs (P<0.001). Of the 654 COVID-19 admissions, most were admitted in ICUs (72.3%) with a 33.2% mortality.<h4>Conclusions</h4>We provide the first multicenter observational cohort study from an African ICU national registry. Distinct management features and outcomes characterise HDU from ICU patients.<h4>Study registration</h4>Clinicaltrials.gov (reference number NCT05456217, date of registration 07 Nov 2022).",
+        "affiliation": "Department of Anesthesia, Aga Khan University, Nairobi, Kenya.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic-eCollection",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "agency": "Wellcome Trust",
+              "acronym": "WT_",
+              "orderIn": 0
+            },
+            {
+              "grantId": "224048/Z/21/Z",
+              "agency": "Wellcome Trust",
+              "orderIn": 0
+            },
+            {
+              "grantId": "MR/V030884/1",
+              "agency": "Medical Research Council",
+              "acronym": "MRC_",
+              "orderIn": 0
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "intensive care unit",
+            "Kenya",
+            "Outcomes",
+            "Registry",
+            "High Dependency Unit"
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1097/CCE.0000000000001036"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7615640"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC7615640?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "Y",
+        "citedByCount": 1,
+        "hasData": "Y",
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasLabsLinks": "Y",
+        "license": "cc by",
+        "hasEvaluations": "N",
+        "authMan": "Y",
+        "epmcAuthMan": "Y",
+        "nihAuthMan": "N",
+        "manuscriptId": "EMS192902",
+        "hasTMAccessionNumbers": "Y",
+        "tmAccessionTypeList": {
+          "accessionType": [
+            "nct",
+            "doi"
+          ]
+        },
+        "dateOfCreation": "2024-02-15",
+        "firstIndexDate": "2024-02-15",
+        "fullTextReceivedDate": "2025-11-26",
+        "dateOfRevision": "2025-05-30",
+        "electronicPublicationDate": "2024-02-01",
+        "firstPublicationDate": "2024-02-01"
+      }
+    ]
+  }
+}

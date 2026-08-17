@@ -1,0 +1,430 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "EXT_ID:42062290 SRC:MED",
+    "internalQuery": "EXT_ID:42062290 SRC:MED",
+    "resultType": "CORE",
+    "cursorMark": "%2A",
+    "pageSize": 1,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "42062290",
+        "source": "MED",
+        "pmid": "42062290",
+        "doi": "10.1038/s41467-026-72649-5",
+        "title": "Nuclear genetic modulation of tissue-specific mitochondrial RNA processing contributes to common disease risk.",
+        "authorString": "Centanini E, Pain O, Chinnery PF, Hodgkinson A.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Centanini E",
+              "firstName": "Eleonora",
+              "lastName": "Centanini",
+              "initials": "E",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7308-4901"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medical and Molecular Genetics, School of Basic and Medical Biosciences, King's College London, London, UK."
+                  },
+                  {
+                    "affiliation": "Mitochondrial Neurobiology Laboratory, The Francis Crick Institute, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Pain O",
+              "firstName": "Oliver",
+              "lastName": "Pain",
+              "initials": "O",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5680-3281"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Maurice Wohl Clinical Neuroscience Institute, Department of Basic and Clinical Neuroscience, Institute of Psychiatry, Psychology and Neuroscience, King's College London, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Chinnery PF",
+              "firstName": "Patrick F",
+              "lastName": "Chinnery",
+              "initials": "PF",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-7065-6617"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Clinical Neuroscience & Medical Research Council Mitochondrial Biology Unit, School of Clinical Medicine, University of Cambridge, Cambridge, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hodgkinson A",
+              "firstName": "Alan",
+              "lastName": "Hodgkinson",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1636-491X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Medical and Molecular Genetics, School of Basic and Medical Biosciences, King's College London, London, UK. alan.hodgkinson@kcl.ac.uk."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5680-3281"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7308-4901"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-7065-6617"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1636-491X"
+            }
+          ]
+        },
+        "journalInfo": {
+          "issue": "1",
+          "volume": "17",
+          "journalIssueId": 4166323,
+          "dateOfPublication": "2026 Apr",
+          "monthOfPublication": 4,
+          "yearOfPublication": 2026,
+          "printPublicationDate": "2026-04-01",
+          "journal": {
+            "title": "Nature communications",
+            "medlineAbbreviation": "Nat Commun",
+            "isoabbreviation": "Nat Commun",
+            "nlmid": "101528555",
+            "essn": "2041-1723",
+            "issn": "2041-1723"
+          }
+        },
+        "pubYear": "2026",
+        "pageInfo": "5899",
+        "abstractText": "Mitochondrial dysfunction is widely implicated in human disease, yet whether it plays a causal role and why effects are tissue-specific remain unclear. Here, we analyse over 15,000 RNA-sequencing datasets from 49 tissue types integrated with germline genetic data to investigate the impact of mitochondrial DNA (mtDNA) transcription on disease risk. We identify 25 nuclear genetic variants associated with mtDNA transcript abundance, revealing gene- and tissue-specific regulatory architectures. We then develop tissue-specific genetic scores to predict mtDNA transcript levels and validate them in independent datasets. Applying these scores to 377,439 UK Biobank participants reveals significant associations between predicted mtDNA transcript abundance and multiple common diseases and quantitative traits, many showing marked tissue specificity, including associations with hypertension and Parkinson's disease in biologically relevant tissues. These findings provide genetic evidence that variation in mtDNA transcriptional processes contributes to complex disease biology and highlight mitochondrial RNA processing as a compelling therapeutic target.",
+        "affiliation": "Department of Medical and Molecular Genetics, School of Basic and Medical Biosciences, King's College London, London, UK.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "grantId": "224486/Z/21/Z",
+              "agency": "Wellcome Trust",
+              "acronym": "WT",
+              "orderIn": 0
+            },
+            {
+              "grantId": "BB/R006075/1",
+              "agency": "RCUK | Biotechnology and Biological Sciences Research Council",
+              "orderIn": 0
+            },
+            {
+              "grantId": "BB/T008709/1",
+              "agency": "Biotechnology and Biological Sciences Research Council",
+              "orderIn": 0
+            },
+            {
+              "grantId": "10748",
+              "agency": "LifeArc",
+              "orderIn": 0
+            },
+            {
+              "grantId": "MC_UU_00028/7",
+              "agency": "Medical Research Council",
+              "orderIn": 0
+            },
+            {
+              "grantId": "PGL23/100048",
+              "agency": "Rosetrees Trust",
+              "orderIn": 0
+            },
+            {
+              "grantId": "226653/Z/22/Z",
+              "agency": "Wellcome Trust",
+              "acronym": "WT",
+              "orderIn": 0
+            },
+            {
+              "grantId": "BB/Y003209/1",
+              "agency": "Biotechnology and Biological Sciences Research Council",
+              "orderIn": 0
+            },
+            {
+              "grantId": "BB/Y003209/1",
+              "agency": "RCUK | Biotechnology and Biological Sciences Research Council",
+              "orderIn": 0
+            },
+            {
+              "grantId": "BB/R006075/1",
+              "agency": "Biotechnology and Biological Sciences Research Council",
+              "orderIn": 0
+            },
+            {
+              "agency": "NIHR Cambridge Biomedical Research Centre",
+              "orderIn": 0
+            },
+            {
+              "grantId": "222811/Z/21/Z",
+              "agency": "Wellcome Trust",
+              "acronym": "WT",
+              "orderIn": 0
+            },
+            {
+              "grantId": "BB/T008709/1",
+              "agency": "RCUK | Biotechnology and Biological Sciences Research Council",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Cell Nucleus",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics",
+                    "majorTopic_YN": "N"
+                  },
+                  {
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Mitochondria",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics",
+                    "majorTopic_YN": "N"
+                  },
+                  {
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Parkinson Disease",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Hypertension",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genetic Predisposition to Disease"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "DNA, Mitochondrial",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics",
+                    "majorTopic_YN": "N"
+                  },
+                  {
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Organ Specificity",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "RNA Processing, Post-Transcriptional",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Genetic Variation"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "RNA, Mitochondrial",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "GE",
+                    "qualifierName": "genetics",
+                    "majorTopic_YN": "N"
+                  },
+                  {
+                    "abbreviation": "ME",
+                    "qualifierName": "metabolism",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "UK Biobank"
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "RNA, mitochondrial",
+              "registryNumber": "0"
+            },
+            {
+              "name": "DNA, Mitochondrial",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1038/s41467-026-72649-5"
+            }
+          ]
+        },
+        "commentCorrectionList": {
+          "commentCorrection": [
+            {
+              "id": "PPR1072848",
+              "source": "PPR",
+              "type": "Preprint in",
+              "note": "Link created based on a title-first author match",
+              "orderIn": 10002
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "citedByCount": 0,
+        "hasData": "N",
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasLabsLinks": "N",
+        "license": "cc by",
+        "hasEvaluations": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2026-07-07",
+        "dateOfCreation": "2026-04-30",
+        "firstIndexDate": "2026-05-02",
+        "dateOfRevision": "2026-08-13",
+        "electronicPublicationDate": "2026-04-30",
+        "firstPublicationDate": "2026-04-30"
+      }
+    ]
+  }
+}

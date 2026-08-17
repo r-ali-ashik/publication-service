@@ -1,0 +1,544 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "EXT_ID:27649897 SRC:MED",
+    "internalQuery": "EXT_ID:27649897 SRC:MED",
+    "resultType": "CORE",
+    "cursorMark": "%2A",
+    "pageSize": 1,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "27649897",
+        "source": "MED",
+        "pmid": "27649897",
+        "pmcid": "PMC5029035",
+        "fullTextIdList": {
+          "fullTextId": [
+            "PMC5029035"
+          ]
+        },
+        "doi": "10.1186/s12884-016-1069-7",
+        "title": "Institutional delivery in public and private sectors in South Asia: a comparative analysis of prospective data from four demographic surveillance sites.",
+        "authorString": "Das S, Alcock G, Azad K, Kuddus A, Kuddus A, Manandhar DS, Shrestha BP, Nair N, Rath S, More NS, Saville N, Houweling TA, Osrin D.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Das S",
+              "firstName": "Sushmita",
+              "lastName": "Das",
+              "initials": "S",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6599-1402"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "SNEHA (Society for Nutrition, Education and Health Action), 310, Urban Health Centre, 60 Feet Road, Dharavi, Mumbai, 400 017, Maharashtra, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Alcock G",
+              "firstName": "Glyn",
+              "lastName": "Alcock",
+              "initials": "G",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "UCL Institute for Global Health, 30 Guilford Street, London, WC1N 1EH, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Azad K",
+              "firstName": "Kishwar",
+              "lastName": "Azad",
+              "initials": "K",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-1734-3221"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Perinatal Care Project, Diabetic Association of Bangladesh, 122 Kazi Nazrul Islam Avenue, Dhaka, 1000, Bangladesh."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kuddus A",
+              "firstName": "Abdul",
+              "lastName": "Kuddus",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0006-9393-0216"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Perinatal Care Project, Diabetic Association of Bangladesh, 122 Kazi Nazrul Islam Avenue, Dhaka, 1000, Bangladesh."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kuddus A",
+              "firstName": "Abdul",
+              "lastName": "Kuddus",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-5561-0031"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Perinatal Care Project, Diabetic Association of Bangladesh, 122 Kazi Nazrul Islam Avenue, Dhaka, 1000, Bangladesh."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Manandhar DS",
+              "firstName": "Dharma S",
+              "lastName": "Manandhar",
+              "initials": "DS",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Mother and Infant Research Activities (MIRA), YB Bhavan, Thapathali, GPO Box 921, Kathmandu, Nepal."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Shrestha BP",
+              "firstName": "Bhim Prasad",
+              "lastName": "Shrestha",
+              "initials": "BP",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Mother and Infant Research Activities (MIRA), YB Bhavan, Thapathali, GPO Box 921, Kathmandu, Nepal."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Nair N",
+              "firstName": "Nirmala",
+              "lastName": "Nair",
+              "initials": "N",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Ekjut, Plot 556B, Potka, Chakradharpur, West Singhbhum, Jharkhand, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Rath S",
+              "firstName": "Shibanand",
+              "lastName": "Rath",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Ekjut, Plot 556B, Potka, Chakradharpur, West Singhbhum, Jharkhand, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "More NS",
+              "firstName": "Neena Shah",
+              "lastName": "More",
+              "initials": "NS",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "SNEHA (Society for Nutrition, Education and Health Action), 310, Urban Health Centre, 60 Feet Road, Dharavi, Mumbai, 400 017, Maharashtra, India."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Saville N",
+              "firstName": "Naomi",
+              "lastName": "Saville",
+              "initials": "N",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1735-3684"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "UCL Institute for Global Health, 30 Guilford Street, London, WC1N 1EH, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Houweling TA",
+              "firstName": "Tanja A J",
+              "lastName": "Houweling",
+              "initials": "TA",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-6090-4376"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Public Health, Erasmus MC University Medical Center Rotterdam, P.O. Box 2040, 3000 CA, Rotterdam, The Netherlands."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Osrin D",
+              "firstName": "David",
+              "lastName": "Osrin",
+              "initials": "D",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-9691-9684"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "UCL Institute for Global Health, 30 Guilford Street, London, WC1N 1EH, UK. d.osrin@ucl.ac.uk."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-5561-0031"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-6090-4376"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0001-9691-9684"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1735-3684"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6599-1402"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-1734-3221"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0006-9393-0216"
+            }
+          ]
+        },
+        "journalInfo": {
+          "volume": "16",
+          "journalIssueId": 2478131,
+          "dateOfPublication": "2016 Sep",
+          "monthOfPublication": 9,
+          "yearOfPublication": 2016,
+          "printPublicationDate": "2016-09-01",
+          "journal": {
+            "title": "BMC pregnancy and childbirth",
+            "medlineAbbreviation": "BMC Pregnancy Childbirth",
+            "isoabbreviation": "BMC Pregnancy Childbirth",
+            "nlmid": "100967799",
+            "essn": "1471-2393",
+            "issn": "1471-2393"
+          }
+        },
+        "pubYear": "2016",
+        "pageInfo": "273",
+        "abstractText": "<h4>Background</h4>Maternity care in South Asia is available in both public and private sectors. Using data from demographic surveillance sites in Bangladesh, Nepal and rural and urban India, we aimed to compare institutional delivery rates and public-private share.<h4>Methods</h4>We used records of maternity care collected in socio-economically disadvantaged communities between 2005 and 2011. Institutional delivery was summarized by four potential determinants: household asset index, maternal schooling, maternal age, and parity. We developed logistic regression models for private sector institutional delivery with these as independent covariates.<h4>Results</h4>The data described 52 750 deliveries. Institutional delivery proportion varied and there were differences in public-private split. In Bangladesh and urban India, the proportion of deliveries in the private sector increased with wealth, maternal education, and age. The opposite was observed in rural India and Nepal.<h4>Conclusions</h4>The proportion of institutional delivery increased with economic status and education. The choice of sector is more complex and provision and perceived quality of public sector services is likely to play a role. Choices for safe maternity are influenced by accessibility, quantity and perceived quality of care. Along with data linkage between private and public sectors, increased regulation should be part of the development of the pluralistic healthcare systems that characterize south Asia.",
+        "affiliation": "SNEHA (Society for Nutrition, Education and Health Action), 310, Urban Health Centre, 60 Feet Road, Dharavi, Mumbai, 400 017, Maharashtra, India.",
+        "publicationStatus": "epublish",
+        "language": "eng",
+        "pubModel": "Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "research-article",
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "grantId": "85417MA/Z/08/Z",
+              "agency": "Wellcome Trust",
+              "acronym": "WT",
+              "orderIn": 0
+            },
+            {
+              "grantId": "ES/I033572/1",
+              "agency": "Economic and Social Research Council",
+              "orderIn": 0
+            },
+            {
+              "grantId": "IS/2/010281409",
+              "agency": "Big Lottery Fund",
+              "orderIn": 0
+            },
+            {
+              "grantId": "091561/Z/10/Z",
+              "agency": "Wellcome Trust",
+              "orderIn": 0
+            },
+            {
+              "grantId": "081052",
+              "agency": "Wellcome Trust",
+              "orderIn": 0
+            },
+            {
+              "grantId": "1748/3001",
+              "agency": "The Health Foundation",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Delivery, Obstetric",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "MT",
+                    "qualifierName": "methods",
+                    "majorTopic_YN": "N"
+                  },
+                  {
+                    "abbreviation": "SN",
+                    "qualifierName": "statistics & numerical data",
+                    "majorTopic_YN": "Y"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Prospective Studies"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Demography"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Pregnancy"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Private Sector",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "SN",
+                    "qualifierName": "statistics & numerical data",
+                    "majorTopic_YN": "Y"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Public Sector",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "SN",
+                    "qualifierName": "statistics & numerical data",
+                    "majorTopic_YN": "Y"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Socioeconomic Factors"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Adolescent"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Adult"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Middle Aged"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Vulnerable Populations",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "SN",
+                    "qualifierName": "statistics & numerical data",
+                    "majorTopic_YN": "Y"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Rural Population",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "SN",
+                    "qualifierName": "statistics & numerical data",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Urban Population",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "SN",
+                    "qualifierName": "statistics & numerical data",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Health Facilities",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "SN",
+                    "qualifierName": "statistics & numerical data",
+                    "majorTopic_YN": "Y"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "India"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Nepal"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Female"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Young Adult"
+            }
+          ]
+        },
+        "keywordList": {
+          "keyword": [
+            "Delivery",
+            "Asia",
+            "Health Facilities",
+            "Private Sector",
+            "Public Sector",
+            "Obstetric"
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1186/s12884-016-1069-7"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "html",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC5029035"
+            },
+            {
+              "availability": "Open access",
+              "availabilityCode": "OA",
+              "documentStyle": "pdf",
+              "site": "Europe_PMC",
+              "url": "https://europepmc.org/articles/PMC5029035?pdf=render"
+            }
+          ]
+        },
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "hasPDF": "Y",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "citedByCount": 23,
+        "hasData": "N",
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasLabsLinks": "N",
+        "license": "cc by",
+        "hasEvaluations": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2017-11-21",
+        "dateOfCreation": "2016-09-22",
+        "firstIndexDate": "2016-09-22",
+        "fullTextReceivedDate": "2020-07-08",
+        "dateOfRevision": "2026-01-27",
+        "electronicPublicationDate": "2016-09-20",
+        "firstPublicationDate": "2016-09-20"
+      }
+    ]
+  }
+}

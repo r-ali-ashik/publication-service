@@ -1,0 +1,62 @@
+{
+  "HitCount": "1",
+  "Request": {
+    "Query": "gid:A10748",
+    "ResultType": "Core",
+    "Page": "1"
+  },
+  "RecordList": {
+    "Record": {
+      "Person": {
+        "FamilyName": "Bates",
+        "GivenName": "Paul",
+        "Initials": "P",
+        "Title": "Dr",
+        "Alias": [
+          {
+            "value": "457384",
+            "Source": "CRUK"
+          },
+          {
+            "value": "0000-0003-0621-0925",
+            "Source": "ORCID"
+          }
+        ]
+      },
+      "Grant": {
+        "Funder": {
+          "Name": "Cancer Research UK",
+          "pubMedSearchTerm": "Cancer Research UK",
+          "FundRefID": "https://doi.org/10.13039/501100000289"
+        },
+        "Id": "10748",
+        "Alias": [
+          "10748",
+          "A10748"
+        ],
+        "Title": "Biomolecular Modelling Laboratory",
+        "Abstract": [
+          {
+            "value": "Malignant melanoma is the most lethal form of skin cancer claiming over 2000 patients lives per year in the UK. It is the distant metastases that are lethal, not the primary tumour, and once the cancer has spread to the liver, lungs or brain prognosis is very poor. Melanomas in the skin spread first to the lymphatic system, then the lymph nodes, and from there through the blood stream to distant sites. To do so the tumours evolve mechanisms to recognise their target cell type, the endothelial cells of the lymphatic and blood capillaries. They do this by expressing receptors on their surface that they use to recognise secreted chemokines from specific endothelial cells. Two of the most powerful endothelial secreted chemokines for melanoma cells are CCL21, expressed by lymphatic endothelial cells, and CXCL12 expressed by endothelial cells of the lung, liver, brain, etc - the sites that melanomas seed to. Antibodies to CCL21 can prevent growth of melanoma cells toward lymphatic endothelial cells and blocking the receptor for CXCL12 in cancer cells is being developed as a therapy for metastatic melanoma. We have developed a protein that contains a high affinity binding domain to CCL21, and which inhibits CCL21 mediated migration of tumour cells into lymphatics. We have now identified that this protein, termed Chemotrap-1 also binds CXCL12, (but not CCL2, CCL11, CCL19 or CCL20), and blocks metastasis of melanoma cells that express CCR7 and CXCR4, the receptors for both CCL21 and CXCL12, respectively. This project is designed to determine the affinity, and specificity of chemotrap to other chemokines, improve the affinity by site directed mutagenesis, determine the half life of chemotrap in animals and its efficacy in animal models of melanoma metastasis. At the end of the project, if successful it should lead to a compound ready to move into the clinical arena through licensing to biotech or pharmaceutical companies.",
+            "Language": "en",
+            "Type": "scientific"
+          },
+          {
+            "value": "In this group we study fundamental and challenging problems in both structural and systems biology; in particular, how macromolecules interact at the atomic level to facilitate cellular events. Much of the work involves the design of novel computer algorithms that are based upon the principles of physics and evolutionary biology. Outputs from these algorithms are often displayed along a time course, indicating, for example, how macromolecules diffuse and interact in the cytosol and how cancer cells migrate through the extracellular matrix. A structural systems biology approach for quantifying the systemic consequences of missense mutations in proteins Gauging the systemic effects of non-synonymous single nucleotide polymorphisms (nsSNPs) is an important topic in the pursuit of personalized medicine. However, it is a non-trivial task to understand how a change at the protein structure level eventually affects a cell\u2019s behaviour. This isbecause complex information, at both the protein and pathway level, has to be integrated. With respect to the fact that the idea of integrating both protein and pathway dynamics to estimate the systemic impact of missense mutations in proteins remains predominantly unexplored, we investigate the practicality of this approach by formulating mathematical models, combined with experimental data, to study missense mutations.",
+            "Language": "en",
+            "Type": "lay"
+          }
+        ],
+        "Type": "Scientific Executive Board - Institutes",
+        "Stream": "Scientific Executive Board",
+        "StartDate": "2009-11-01",
+        "EndDate": "2014-10-31"
+      },
+      "Institution": {
+        "Name": "Cancer Research UK London Research Institute",
+        "RORID": "04tnbqb63",
+        "RorOfficialName": "The Francis Crick Institute"
+      }
+    }
+  }
+}

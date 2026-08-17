@@ -1,0 +1,67 @@
+{
+  "HitCount": "1",
+  "Request": {
+    "Query": "gid:210734",
+    "ResultType": "Core",
+    "Page": "1"
+  },
+  "RecordList": {
+    "Record": {
+      "Person": {
+        "FamilyName": "Orville",
+        "GivenName": "Allen",
+        "Initials": "A",
+        "Title": "Dr",
+        "Alias": [
+          {
+            "value": "0000-0002-7803-1777",
+            "Source": "ORCID"
+          },
+          {
+            "value": "80485D64-E725-47E5-8A06-A54600FC0E0B",
+            "Source": "Wellcome Trust"
+          }
+        ]
+      },
+      "Grant": {
+        "Funder": {
+          "Name": "Wellcome Trust",
+          "pubMedSearchTerm": "Wellcome Trust",
+          "FundRefID": "https://doi.org/10.13039/100010269"
+        },
+        "Id": "210734",
+        "Doi": "10.35802/210734",
+        "Alias": [
+          "210734",
+          "210734/Z/18/Z"
+        ],
+        "Title": "Dynamic Structural Biology: New Tools and Strategies for General Applications",
+        "Abstract": [
+          {
+            "value": "X-ray crystallography and cryo-EM are essential tools for structural biologists, but these data are almost always from samples held at 100 K. Life is dynamic and function is not compatible with the cryogenic conditions. X-ray Free Electron Lasers (XFELs) offer new opportunities because their unparalleled intensity reduces the crystal size requirements such that even submicron size crystals yield high quality structures.1-3 The fs pulse provides extraordinary temporal resolution and data without radiation-induced alterations.4-9 XFELs are motivating new serial data collection methods at room temperature.10-13 Synchrotron beamlines like Diamond\u2019s VMXi with high-flux, micro-focus, and fast detector are also pushing serial methods that complement XFELs. What is critically missing are tools to manipulate microcrystal samples and to correlate enzyme kinetics, spectroscopy, and time-resolved structural biology. Therefore, the specific aims of this proposal are to i) extend and generalize experimental methods in enzyme kinetics to microcrystalline samples, and ii) and iii) to develop time-resolved structural biology in general at XFELs (ii) and at synchrotrons (iii). In particular, we will correlate room-temperature, serial crystallographic and spectroscopic data to determine the electronic and atomic structures of metalloenzymes engaged in catalysis. Some of our enzymes create Fe(IV)=O intermediates, whereas beta-lactamases are responsible for antimicrobial resistance.",
+            "Language": "en",
+            "Type": "scientific"
+          },
+          {
+            "value": "To capture atomic resolution \u201cmovies\u201d of macromolecules engaged in function has been a grand challenge in structural biology since Nobel laureate Max Perutz attempted to measure the structural impact of O2 binding to hemoglobin crystals. His large crystals cracked when he tested this function because it triggered significant conformational dynamics. We are currently experiencing a step-change in time-resolved functional studies linked to serial femtosecond crystallography. This room temperature technique exploits micron-size crystals and fs pulses from X-ray Free Electron Lasers (XFELs, new sources that are 9-orders of magnitude brighter than synchrotrons like Diamond Light Source). We will will correlate room-temperature, serial crystallographic and spectroscopic data to determine the time-resolved electronic and atomic structures of metalloenzymes engaged in catalysis. Both types of data come from the same sample and X-ray pulse. Some of our target enzymes use O2 to create reactive Fe(IV)=O intermediates, whereas beta-lactamases are responsible for antimicrobial resistance.",
+            "Language": "en",
+            "Type": "lay"
+          }
+        ],
+        "Type": "Investigator Award in Science",
+        "Stream": "Molecular Basis of Cell Function",
+        "StartDate": "2018-06-01",
+        "EndDate": "2023-05-31",
+        "Amount": {
+          "value": 2500000.0,
+          "Currency": "GBP"
+        }
+      },
+      "Institution": {
+        "Name": "Diamond Light Source Ltd",
+        "RORID": "05etxs293",
+        "RorOfficialName": "Diamond Light Source"
+      }
+    }
+  }
+}

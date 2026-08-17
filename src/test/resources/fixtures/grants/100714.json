@@ -1,0 +1,61 @@
+{
+  "HitCount": "1",
+  "Request": {
+    "Query": "gid:100714",
+    "ResultType": "Core",
+    "Page": "1"
+  },
+  "RecordList": {
+    "Record": {
+      "Person": {
+        "FamilyName": "Mabey",
+        "GivenName": "David",
+        "Initials": "D",
+        "Title": "Professor",
+        "Alias": [
+          {
+            "value": "-262427",
+            "Source": "MRC"
+          },
+          {
+            "value": "0000-0002-0031-8276",
+            "Source": "ORCID"
+          },
+          {
+            "value": "8ABDA5A4-76C2-4C0D-B7CC-A49D01808E57",
+            "Source": "Wellcome Trust"
+          }
+        ]
+      },
+      "Grant": {
+        "Funder": {
+          "Name": "Wellcome Trust",
+          "pubMedSearchTerm": "Wellcome Trust",
+          "FundRefID": "https://doi.org/10.13039/100010269"
+        },
+        "Id": "100714",
+        "Doi": "10.35802/100714",
+        "Alias": "100714",
+        "Title": "Wellcome Trust Bloomsbury Centre for Global Health Research.",
+        "Abstract": {
+          "value": "The Bloomsbury Centre will recruit the best young clinical and non-clinical scientists committed to research on the health problems of low and middle income countries (LMIC); spend time with them discussing possible options for research topics, supervisors and geographical focus (through the Centre's extensive collaborative network in developing countries); work with them to develop competitive proposals; provide them with the support, training and academic environment they need to develop into independent researchers; and facilitate their academic and clinical career progression. Aspiring fellows will present their proposals to the Centre's multidisciplinary Policy Group some weeks before submission, to ensure that they are of the highest possible quality through ongoing discussion with the most appropriate senior colleagues. We are committed to training developing country scientists. Our senior clinical fellows based in LMIC have an impressive track record in supporting and mentoring local scientists, many of whom have received support from the Wellcome Trust and other international funding agencies. We will continue to support applications from staff and students in our collaborating institutionsfor fellowships through the Wellcome Trust African Institutions Initiative, the South Asia Centre for Chronic Diseases, the Strategic Award for the Population Science of Maternal and Child Survival, and other programmes for developing country scientists. We will strengthen our partnership with developing country universities in postgraduate training, through joint supervision of students registered in partner institutions, short courses and \"sandwich\" programmes in which students and staff from partner institutions spend time in London learning specific skills.",
+          "Language": "en",
+          "Type": "scientific"
+        },
+        "Type": "Centres for Global Health Research",
+        "Stream": "Population and Public Health",
+        "StartDate": "2013-08-01",
+        "EndDate": "2019-01-31",
+        "Amount": {
+          "value": 769265.0,
+          "Currency": "GBP"
+        }
+      },
+      "Institution": {
+        "Name": "London School of Hygiene & Tropical Medicine",
+        "RORID": "00a0jsq62",
+        "RorOfficialName": "London School of Hygiene & Tropical Medicine"
+      }
+    }
+  }
+}

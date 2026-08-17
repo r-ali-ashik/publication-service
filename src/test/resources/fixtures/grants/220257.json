@@ -1,0 +1,129 @@
+{
+  "HitCount": "2",
+  "Request": {
+    "Query": "gid:220257",
+    "ResultType": "Core",
+    "Page": "1"
+  },
+  "RecordList": {
+    "Record": [
+      {
+        "Person": {
+          "FamilyName": "Hartley",
+          "GivenName": "Richard",
+          "Initials": "RC",
+          "Title": "Prof",
+          "Alias": [
+            {
+              "value": "0000-0003-1033-5405",
+              "Source": "ORCID"
+            },
+            {
+              "value": "68C7378A-FA88-4B47-9619-A49D018045F2",
+              "Source": "Wellcome Trust"
+            }
+          ]
+        },
+        "Grant": {
+          "Funder": {
+            "Name": "Wellcome Trust",
+            "pubMedSearchTerm": "Wellcome Trust",
+            "FundRefID": "https://doi.org/10.13039/100010269"
+          },
+          "Id": "220257",
+          "Doi": "10.35802/220257",
+          "Alias": [
+            "220257",
+            "220257/B/20/Z"
+          ],
+          "Title": "Exploring mitochondrial metabolism in health and disease using targeted biological chemistry",
+          "Abstract": [
+            {
+              "value": "The molecular mechanisms by which mitochondrial reactive species, metabolites and redox signals contribute to physiology and pathology are unclear. This is in large part because these processes are difficult to assess and modulate in vivo. Our goals are to establish general chemical biology approaches to determine the mechanisms of mitochondrial physiology and dysfunction in vivo and from this develop new therapeutic strategies. The aims are based on the success of our previous Joint Investigator Award, but the specific chemical biology approaches to be used, the insights to be attained and the models have been refined and developed, based on our work over the past four years. These goals will be achieved by addressing three research challenges in cells and in vivo: A: Can we determine how mitochondria operate during normal physiology, and are disrupted during pathology, by targeting probes to measure reactive species and alterations to signaling pathways? B: Can targeting bioactive molecules to mitochondria prevent pathological disruption of mitochondrial function and generate potential therapies? C: Can the above methods to monitor and modulate mitochondrial function be assessed in animal models of human diseases and thus drive the development of rational, translatable therapies?",
+              "Language": "en",
+              "Type": "scientific"
+            },
+            {
+              "value": "Within our cells the energy from food is released by cell components called mitochondria. So, problems with mitochondria contribute to a large number of different diseases, such as diabetes, Parkinson's disease, inflammation and also to acute injuries such as heart attack and stroke. To find out more about what goes wrong with mitochondria in these diseases we will make a range of different small molecules that are designed to go to mitochondria within cells. Some of these molecules will be used to report back on what is going wrong with mitochondria. Other molecules will be designed to alter mitochondrial function in ways that tell us how they are contributing to diseases. Finally, we will also develop molecules that are designed to block some of the damage occurring in the mitochondria and this may enable us to come up with new types of drugs for these diseases.",
+              "Language": "en",
+              "Type": "lay"
+            }
+          ],
+          "Type": "Investigator Award in Science",
+          "Stream": "Cell and Developmental Biology",
+          "StartDate": "2021-01-01",
+          "EndDate": "2026-03-31",
+          "Amount": {
+            "value": 1678686.0,
+            "Currency": "GBP"
+          }
+        },
+        "Institution": {
+          "Name": "University of Glasgow",
+          "RORID": "00vtgdb53",
+          "RorOfficialName": "University of Glasgow"
+        }
+      },
+      {
+        "Person": {
+          "FamilyName": "Murphy",
+          "GivenName": "Michael",
+          "Initials": "MP",
+          "Title": "Prof",
+          "Alias": [
+            {
+              "value": "-107117",
+              "Source": "MRC"
+            },
+            {
+              "value": "0000-0003-1115-9618",
+              "Source": "ORCID"
+            },
+            {
+              "value": "47BC38D3-376F-4907-BEAA-A49D018064E2",
+              "Source": "Wellcome Trust"
+            }
+          ]
+        },
+        "Grant": {
+          "Funder": {
+            "Name": "Wellcome Trust",
+            "pubMedSearchTerm": "Wellcome Trust",
+            "FundRefID": "https://doi.org/10.13039/100010269"
+          },
+          "Id": "220257",
+          "Doi": "10.35802/220257",
+          "Alias": [
+            "220257",
+            "220257/B/20/Z"
+          ],
+          "Title": "Exploring mitochondrial metabolism in health and disease using targeted biological chemistry",
+          "Abstract": [
+            {
+              "value": "The molecular mechanisms by which mitochondrial reactive species, metabolites and redox signals contribute to physiology and pathology are unclear. This is in large part because these processes are difficult to assess and modulate in vivo. Our goals are to establish general chemical biology approaches to determine the mechanisms of mitochondrial physiology and dysfunction in vivo and from this develop new therapeutic strategies. The aims are based on the success of our previous Joint Investigator Award, but the specific chemical biology approaches to be used, the insights to be attained and the models have been refined and developed, based on our work over the past four years. These goals will be achieved by addressing three research challenges in cells and in vivo: A: Can we determine how mitochondria operate during normal physiology, and are disrupted during pathology, by targeting probes to measure reactive species and alterations to signaling pathways? B: Can targeting bioactive molecules to mitochondria prevent pathological disruption of mitochondrial function and generate potential therapies? C: Can the above methods to monitor and modulate mitochondrial function be assessed in animal models of human diseases and thus drive the development of rational, translatable therapies?",
+              "Language": "en",
+              "Type": "scientific"
+            },
+            {
+              "value": "Within our cells the energy from food is released by cell components called mitochondria. So, problems with mitochondria contribute to a large number of different diseases, such as diabetes, Parkinson's disease, inflammation and also to acute injuries such as heart attack and stroke. To find out more about what goes wrong with mitochondria in these diseases we will make a range of different small molecules that are designed to go to mitochondria within cells. Some of these molecules will be used to report back on what is going wrong with mitochondria. Other molecules will be designed to alter mitochondrial function in ways that tell us how they are contributing to diseases. Finally, we will also develop molecules that are designed to block some of the damage occurring in the mitochondria and this may enable us to come up with new types of drugs for these diseases.",
+              "Language": "en",
+              "Type": "lay"
+            }
+          ],
+          "Type": "Investigator Award in Science",
+          "Stream": "Cell and Developmental Biology",
+          "StartDate": "2021-01-01",
+          "EndDate": "2026-03-31",
+          "Amount": {
+            "value": 1678686.0,
+            "Currency": "GBP"
+          }
+        },
+        "Institution": {
+          "Name": "UNIVERSITY OF CAMBRIDGE",
+          "RORID": "ror.org/013meh722"
+        }
+      }
+    ]
+  }
+}

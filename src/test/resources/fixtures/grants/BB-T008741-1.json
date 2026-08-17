@@ -1,0 +1,46 @@
+{
+  "HitCount": "1",
+  "Request": {
+    "Query": "gid:BB/T008741/1",
+    "ResultType": "Core",
+    "Page": "1"
+  },
+  "RecordList": {
+    "Record": {
+      "Person": {
+        "FamilyName": "Lane",
+        "GivenName": "Jonathan",
+        "Initials": "J",
+        "Title": "Professor",
+        "Alias": [
+          {
+            "value": "465533",
+            "Source": "CRUK"
+          },
+          {
+            "value": "14054",
+            "Source": "Wellcome Trust"
+          }
+        ]
+      },
+      "Grant": {
+        "Funder": {
+          "Name": "Biotechnology and Biological Sciences Research Council",
+          "pubMedSearchTerm": "Biotechnology and Biological Sciences Research Council",
+          "FundRefID": "https://doi.org/10.13039/501100000268"
+        },
+        "Id": "BB/T008741/1",
+        "Alias": "BB/T008741/1",
+        "Title": "South West Biosciences Doctoral Training Partnership (SWBio3)",
+        "StartDate": "2020-10-01",
+        "EndDate": "2028-09-30"
+      },
+      "Institution": {
+        "Name": "University of Bristol",
+        "Department": "Biochemistry",
+        "RORID": "0524sp257",
+        "RorOfficialName": "University of Bristol"
+      }
+    }
+  }
+}

@@ -1,0 +1,547 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "resultList": {
+    "result": [
+      {
+        "id": "42531035",
+        "source": "MED",
+        "pmid": "42531035",
+        "doi": "10.1107/s2052252526005658",
+        "title": "Droplet-on-demand tape drive and X-ray emission spectroscopy prototypes for time-resolved serial crystallography on VMXi at Diamond Light Source.",
+        "authorString": "Aller P, Sanchez-Weatherby J, Telfer A, Bosman R, Devenish N, Hinchliffe P, Horrell S, Ip J, Littlewood R, Male A, Gimenez Navarro E, Neuman U, Kamps JJAG, Omar D, Parkinson L, Pandi M, Rubies N, Sandy J, Shilova A, Spencer J, Spiers J, Sutter JP, Thompson AJ, Tooke CL, Williams B, Zhou T, Hough MA, Orville AM.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Aller P",
+              "firstName": "Pierre",
+              "lastName": "Aller",
+              "initials": "P",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-1793-7030"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Research Complex at Harwell, Rutherford Appleton Laboratory, Didcot, OX11 0FA, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sanchez-Weatherby J",
+              "firstName": "Juan",
+              "lastName": "Sanchez-Weatherby",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Research Complex at Harwell, Rutherford Appleton Laboratory, Didcot, OX11 0FA, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Telfer A",
+              "firstName": "Abbey",
+              "lastName": "Telfer",
+              "initials": "A",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-7525-8052"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Research Complex at Harwell, Rutherford Appleton Laboratory, Didcot, OX11 0FA, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Bosman R",
+              "firstName": "Robert",
+              "lastName": "Bosman",
+              "initials": "R",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-9939-602X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Devenish N",
+              "firstName": "Nicholas",
+              "lastName": "Devenish",
+              "initials": "N",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0000-3030-6180"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hinchliffe P",
+              "firstName": "Philip",
+              "lastName": "Hinchliffe",
+              "initials": "P",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Biochemistry and Cellular and Molecular Medicine, Biomedical Sciences Building, University of Bristol, Bristol, BS8 1TD, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Centre for Computational Chemistry, School of Chemistry, University of Bristol, Bristol BS8 1TS, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Horrell S",
+              "firstName": "Sam",
+              "lastName": "Horrell",
+              "initials": "S",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Research Complex at Harwell, Rutherford Appleton Laboratory, Didcot, OX11 0FA, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ip J",
+              "firstName": "Jophy",
+              "lastName": "Ip",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Littlewood R",
+              "firstName": "Richard",
+              "lastName": "Littlewood",
+              "initials": "R",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Male A",
+              "firstName": "Andrew",
+              "lastName": "Male",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Gimenez Navarro E",
+              "firstName": "Eva",
+              "lastName": "Gimenez Navarro",
+              "initials": "E",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Neuman U",
+              "firstName": "Urszula",
+              "lastName": "Neuman",
+              "initials": "U",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Kamps JJAG",
+              "firstName": "Jos J A G",
+              "lastName": "Kamps",
+              "initials": "JJAG",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Research Complex at Harwell, Rutherford Appleton Laboratory, Didcot, OX11 0FA, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Omar D",
+              "firstName": "David",
+              "lastName": "Omar",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Parkinson L",
+              "firstName": "Laura",
+              "lastName": "Parkinson",
+              "initials": "L",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Computational Chemistry, School of Chemistry, University of Bristol, Bristol BS8 1TS, United Kingdom."
+                  },
+                  {
+                    "affiliation": "School of Biochemistry and Cellular and Molecular Medicine, Biomedical Sciences Building, University of Bristol, Bristol, BS8 1TD, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Pandi M",
+              "firstName": "Muthraj",
+              "lastName": "Pandi",
+              "initials": "M",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Rubies N",
+              "firstName": "Nico",
+              "lastName": "Rubies",
+              "initials": "N",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sandy J",
+              "firstName": "James",
+              "lastName": "Sandy",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Shilova A",
+              "firstName": "Anastasya",
+              "lastName": "Shilova",
+              "initials": "A",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Spencer J",
+              "firstName": "James",
+              "lastName": "Spencer",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "School of Biochemistry and Cellular and Molecular Medicine, Biomedical Sciences Building, University of Bristol, Bristol, BS8 1TD, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Spiers J",
+              "firstName": "Jonathan",
+              "lastName": "Spiers",
+              "initials": "J",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sutter JP",
+              "firstName": "John P",
+              "lastName": "Sutter",
+              "initials": "JP",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Thompson AJ",
+              "firstName": "Amy J",
+              "lastName": "Thompson",
+              "initials": "AJ",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2174-2751"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Tooke CL",
+              "firstName": "Catherine L",
+              "lastName": "Tooke",
+              "initials": "CL",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2180-3235"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Life Sciences and Centre of Evolution, University of Bath, Claverton Down, Bath, BA2 7AY, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Williams B",
+              "firstName": "Ben",
+              "lastName": "Williams",
+              "initials": "B",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Zhou T",
+              "firstName": "Tiankun",
+              "lastName": "Zhou",
+              "initials": "T",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Research Complex at Harwell, Rutherford Appleton Laboratory, Didcot, OX11 0FA, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Hough MA",
+              "firstName": "Michael A",
+              "lastName": "Hough",
+              "initials": "MA",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0001-7377-6713"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Research Complex at Harwell, Rutherford Appleton Laboratory, Didcot, OX11 0FA, United Kingdom."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Orville AM",
+              "firstName": "Allen M",
+              "lastName": "Orville",
+              "initials": "AM",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-7803-1777"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Diamond Light Source Ltd, Harwell Science and Innovation Campus, Didcot, OX11 0DE, United Kingdom."
+                  },
+                  {
+                    "affiliation": "Research Complex at Harwell, Rutherford Appleton Laboratory, Didcot, OX11 0FA, United Kingdom."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0001-7377-6713"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-1793-7030"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-7525-8052"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-7803-1777"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0002-9939-602X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2174-2751"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2180-3235"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0000-3030-6180"
+            }
+          ]
+        },
+        "journalInfo": {
+          "journalIssueId": 4228724,
+          "dateOfPublication": "2026 Sep",
+          "monthOfPublication": 9,
+          "yearOfPublication": 2026,
+          "printPublicationDate": "2026-09-01",
+          "journal": {
+            "title": "IUCrJ",
+            "medlineAbbreviation": "IUCrJ",
+            "isoabbreviation": "IUCrJ",
+            "issn": "2052-2525",
+            "nlmid": "101623101",
+            "essn": "2052-2525"
+          }
+        },
+        "pubYear": "2026",
+        "abstractText": "Time-resolved X-ray crystallography is experiencing a resurgence, in part because of serial methods that readily allow scientists to create stop-motion movies of the macromolecular functions of photoactivation, enzyme-catalysed reactions and ligand-induced conformational changes triggering further downstream signalling events. While some reactions can be initiated with light, either naturally or using photocaged compounds, a more generally applicable approach is to mix microcrystals with reagents at varying time points prior to exposure to the X-ray beam. A powerful approach has been to combine droplet-on-demand `tape drive' sample delivery with X-ray emission spectroscopy (XES) that correlates atomic structure with the electronic states of metal ions within the sample. To the best of our knowledge, such a combined methodology has not been deployed previously on a synchrotron beamline but has been restricted to X-ray free-electron lasers. Here we describe two independent prototype experiments along the development pathway to a combined droplet-on-demand diffraction and XES system on the microfocus synchrotron beamline VMXi at Diamond Light Source. We demonstrate the collection of a high-quality serial diffraction data set from microcrystals within droplets having a volume of hundreds of picolitres deposited on a moving tape. In separate experiments on VMXi, we collected XES data from microcrystals of a copper enzyme delivered using a high-viscosity extruder. Together, these results demonstrate the feasibility of combined droplet-on-demand serial crystallography and XES experiments using a third-generation synchrotron beamline.",
+        "affiliation": "Research Complex at Harwell, Rutherford Appleton Laboratory, Didcot, OX11 0FA, United Kingdom.",
+        "publicationStatus": "aheadofprint",
+        "language": "eng",
+        "pubModel": "Print-Electronic",
+        "pubTypeList": {
+          "pubType": [
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "grantId": "229",
+              "agency": "UK Research and Innovation",
+              "orderIn": 0
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "citedByCount": 0,
+        "hasData": "N",
+        "hasReferences": "N",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasLabsLinks": "N",
+        "hasEvaluations": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCreation": "2026-07-30",
+        "firstIndexDate": "2026-07-31",
+        "dateOfRevision": "2026-07-30",
+        "electronicPublicationDate": "2026-09-01",
+        "firstPublicationDate": "2026-09-01"
+      }
+    ]
+  }
+}

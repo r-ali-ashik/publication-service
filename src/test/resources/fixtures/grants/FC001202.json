@@ -1,0 +1,117 @@
+{
+  "HitCount": "3",
+  "Request": {
+    "Query": "gid:FC001202",
+    "ResultType": "Core",
+    "Page": "1"
+  },
+  "RecordList": {
+    "Record": [
+      {
+        "Person": {
+          "FamilyName": "Van Loo",
+          "GivenName": "Peter",
+          "Initials": "P",
+          "Title": "Dr",
+          "Alias": [
+            {
+              "value": "516814",
+              "Source": "CRUK"
+            },
+            {
+              "value": "0000-0003-0292-1949",
+              "Source": "ORCID"
+            }
+          ]
+        },
+        "Grant": {
+          "Funder": {
+            "Name": "Medical Research Council",
+            "pubMedSearchTerm": "Medical Research Council",
+            "FundRefID": "https://doi.org/10.13039/501100000265"
+          },
+          "Id": "FC001202",
+          "Alias": "FC001202",
+          "Title": "Cancer Genomics Laboratory",
+          "StartDate": "2015-04-01",
+          "EndDate": "2021-03-31"
+        },
+        "Institution": {
+          "Name": "Francis Crick Institute",
+          "RORID": "04tnbqb63",
+          "RorOfficialName": "The Francis Crick Institute"
+        }
+      },
+      {
+        "Person": {
+          "FamilyName": "Van Loo",
+          "GivenName": "Peter",
+          "Initials": "P",
+          "Title": "Dr",
+          "Alias": [
+            {
+              "value": "516814",
+              "Source": "CRUK"
+            },
+            {
+              "value": "0000-0003-0292-1949",
+              "Source": "ORCID"
+            }
+          ]
+        },
+        "Grant": {
+          "Funder": {
+            "Name": "Cancer Research UK",
+            "pubMedSearchTerm": "Cancer Research UK",
+            "FundRefID": "https://doi.org/10.13039/501100000289"
+          },
+          "Id": "FC001202",
+          "Alias": "FC001202",
+          "Title": "Cancer Genomics Laboratory",
+          "StartDate": "2015-04-01",
+          "EndDate": "2021-03-31"
+        },
+        "Institution": {
+          "Name": "Francis Crick Institute",
+          "RORID": "04tnbqb63",
+          "RorOfficialName": "The Francis Crick Institute"
+        }
+      },
+      {
+        "Person": {
+          "FamilyName": "Van Loo",
+          "GivenName": "Peter",
+          "Initials": "P",
+          "Title": "Dr",
+          "Alias": [
+            {
+              "value": "516814",
+              "Source": "CRUK"
+            },
+            {
+              "value": "0000-0003-0292-1949",
+              "Source": "ORCID"
+            }
+          ]
+        },
+        "Grant": {
+          "Funder": {
+            "Name": "Wellcome Trust",
+            "pubMedSearchTerm": "Wellcome Trust",
+            "FundRefID": "https://doi.org/10.13039/100010269"
+          },
+          "Id": "FC001202",
+          "Alias": "FC001202",
+          "Title": "Cancer Genomics Laboratory",
+          "StartDate": "2015-04-01",
+          "EndDate": "2021-03-31"
+        },
+        "Institution": {
+          "Name": "Francis Crick Institute",
+          "RORID": "04tnbqb63",
+          "RorOfficialName": "The Francis Crick Institute"
+        }
+      }
+    ]
+  }
+}

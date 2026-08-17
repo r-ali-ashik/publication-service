@@ -1,0 +1,184 @@
+{
+  "HitCount": "3",
+  "Request": {
+    "Query": "gid:224486/Z/21/Z",
+    "ResultType": "Core",
+    "Page": "1"
+  },
+  "RecordList": {
+    "Record": [
+      {
+        "Person": {
+          "FamilyName": "Jones",
+          "GivenName": "Nick",
+          "Initials": "N",
+          "Alias": [
+            {
+              "value": "0000-0002-4083-972X",
+              "Source": "ORCID"
+            },
+            {
+              "value": "00FCB492-36DD-4C2E-881C-A6860103FBD6",
+              "Source": "Wellcome Trust"
+            }
+          ]
+        },
+        "Grant": {
+          "Funder": {
+            "Name": "Wellcome Trust",
+            "pubMedSearchTerm": "Wellcome Trust",
+            "FundRefID": "https://doi.org/10.13039/100010269"
+          },
+          "Id": "224486",
+          "Alias": [
+            "224486",
+            "224486/Z/21/Z"
+          ],
+          "Title": "Cryptic single-cell mitochondrial DNA mutations in human brain aging and neurodegeneration",
+          "Abstract": [
+            {
+              "value": "The prevalence of neurodegenerative disorders is increasing at an alarming rate, but our limited understanding of disease mechanisms has impeded the development of new treatments. The association between mitochondrial DNA (mtDNA) mutations, ageing and disease has been known for some time, but a causal link is mostly supported by extreme mouse-mutants or rare human genetic diseases. Our preliminary analysis has uncovered an unexpected, and enormous, diversity of hidden (or \u2018cryptic\u2019) mtDNA mutations at the single-cell level in aged humans. We have established new mathematical and experimental methods enabling us to show the functional consequences of these cryptic mutations, and have preliminary evidence they have aging-like effects on gene-expression which can be controlled by caloric-restriction. Here we will map the accumulation of cryptic-mtDNA-mutations in the human brain throughout the life-course, and then model this process in mice. We will determine whether three interventions can decelerate cryptic-mutation accumulation, and thereby slow progression in mouse models of Parkinson\u2019s disease. Parkinson\u2019s disease has been closely linked to age-related mtDNA mutations in humans. We anticipate this will show a direct link between the accumulation of cryptic-mtDNA-mutations in single-cells and age-related pathology at the single-cell level, and show that this is amenable to therapeutic manipulation.",
+              "Language": "en",
+              "Type": "scientific"
+            },
+            {
+              "value": "Background: Mitochondrial DNA (mtDNA) mutations accumulate with age, but it is not clear whether they contribute to common age-related diseases. Analysing thousands of single cells, our preliminary work has revealed an unexpected extraordinary diversity of different mtDNA-mutations that cannot be detected by analysing pooled cells in bulk tissue samples. These \u2018cryptic\u2019 mtDNA-mutations are acquired during life and appear to disrupt expression of genes linked to aging and neurodegeneration. Approach: We will map the single-cell landscape of mtDNA in the human brain throughout the lifecourse, and show how \u2018cryptic\u2019 mutations contribute to cellular ageing and neurodegenerative mechanisms. Modelling our observations in mice, we will determine whether three different interventions reduce the cryptic-mutation burden and thereby modify pathways of neurodegeneration. Impact: This will provide experimental evidence that cryptic-mtDNA-mutations contribute to ageing and neurodegeneration, and give evidence that this can be controlled, opening a new avenue for treatment.",
+              "Language": "en",
+              "Type": "lay"
+            }
+          ],
+          "Type": "Collaborative Award in Science",
+          "Stream": "Genetics, Genomics and Population Research",
+          "StartDate": "2022-10-01",
+          "EndDate": "2027-09-30",
+          "Amount": {
+            "value": 2094546.0,
+            "Currency": "GBP"
+          }
+        },
+        "Institution": {
+          "Name": "Imperial College London",
+          "RORID": "ror.org/041kmwe10"
+        }
+      },
+      {
+        "Person": {
+          "FamilyName": "Spillantini",
+          "GivenName": "Maria Grazia",
+          "Initials": "M",
+          "Title": "Prof",
+          "Alias": [
+            {
+              "value": "-59794",
+              "Source": "MRC"
+            },
+            {
+              "value": "0000-0002-8544-7332",
+              "Source": "ORCID"
+            },
+            {
+              "value": "A8D8BD8A-CBCA-47EA-A9C0-A49D017CFAD6",
+              "Source": "Wellcome Trust"
+            }
+          ]
+        },
+        "Grant": {
+          "Funder": {
+            "Name": "Wellcome Trust",
+            "pubMedSearchTerm": "Wellcome Trust",
+            "FundRefID": "https://doi.org/10.13039/100010269"
+          },
+          "Id": "224486",
+          "Alias": [
+            "224486",
+            "224486/Z/21/Z"
+          ],
+          "Title": "Cryptic single-cell mitochondrial DNA mutations in human brain aging and neurodegeneration",
+          "Abstract": [
+            {
+              "value": "The prevalence of neurodegenerative disorders is increasing at an alarming rate, but our limited understanding of disease mechanisms has impeded the development of new treatments. The association between mitochondrial DNA (mtDNA) mutations, ageing and disease has been known for some time, but a causal link is mostly supported by extreme mouse-mutants or rare human genetic diseases. Our preliminary analysis has uncovered an unexpected, and enormous, diversity of hidden (or \u2018cryptic\u2019) mtDNA mutations at the single-cell level in aged humans. We have established new mathematical and experimental methods enabling us to show the functional consequences of these cryptic mutations, and have preliminary evidence they have aging-like effects on gene-expression which can be controlled by caloric-restriction. Here we will map the accumulation of cryptic-mtDNA-mutations in the human brain throughout the life-course, and then model this process in mice. We will determine whether three interventions can decelerate cryptic-mutation accumulation, and thereby slow progression in mouse models of Parkinson\u2019s disease. Parkinson\u2019s disease has been closely linked to age-related mtDNA mutations in humans. We anticipate this will show a direct link between the accumulation of cryptic-mtDNA-mutations in single-cells and age-related pathology at the single-cell level, and show that this is amenable to therapeutic manipulation.",
+              "Language": "en",
+              "Type": "scientific"
+            },
+            {
+              "value": "Background: Mitochondrial DNA (mtDNA) mutations accumulate with age, but it is not clear whether they contribute to common age-related diseases. Analysing thousands of single cells, our preliminary work has revealed an unexpected extraordinary diversity of different mtDNA-mutations that cannot be detected by analysing pooled cells in bulk tissue samples. These \u2018cryptic\u2019 mtDNA-mutations are acquired during life and appear to disrupt expression of genes linked to aging and neurodegeneration. Approach: We will map the single-cell landscape of mtDNA in the human brain throughout the lifecourse, and show how \u2018cryptic\u2019 mutations contribute to cellular ageing and neurodegenerative mechanisms. Modelling our observations in mice, we will determine whether three different interventions reduce the cryptic-mutation burden and thereby modify pathways of neurodegeneration. Impact: This will provide experimental evidence that cryptic-mtDNA-mutations contribute to ageing and neurodegeneration, and give evidence that this can be controlled, opening a new avenue for treatment.",
+              "Language": "en",
+              "Type": "lay"
+            }
+          ],
+          "Type": "Collaborative Award in Science",
+          "Stream": "Genetics, Genomics and Population Research",
+          "StartDate": "2022-10-01",
+          "EndDate": "2027-09-30",
+          "Amount": {
+            "value": 2094546.0,
+            "Currency": "GBP"
+          }
+        },
+        "Institution": {
+          "Name": "UNIVERSITY OF CAMBRIDGE",
+          "RORID": "ror.org/013meh722"
+        }
+      },
+      {
+        "Person": {
+          "FamilyName": "Chinnery",
+          "GivenName": "Patrick F.",
+          "Initials": "PF",
+          "Title": "Prof",
+          "Alias": [
+            {
+              "value": "-170988",
+              "Source": "MRC"
+            },
+            {
+              "value": "0000-0002-7065-6617",
+              "Source": "ORCID"
+            },
+            {
+              "value": "EF86A4AB-D765-4C21-9D08-A49D0180CA6E",
+              "Source": "Wellcome Trust"
+            }
+          ]
+        },
+        "Grant": {
+          "Funder": {
+            "Name": "Wellcome Trust",
+            "pubMedSearchTerm": "Wellcome Trust",
+            "FundRefID": "https://doi.org/10.13039/100010269"
+          },
+          "Id": "224486",
+          "Alias": [
+            "224486",
+            "224486/Z/21/Z"
+          ],
+          "Title": "Cryptic single-cell mitochondrial DNA mutations in human brain aging and neurodegeneration",
+          "Abstract": [
+            {
+              "value": "The prevalence of neurodegenerative disorders is increasing at an alarming rate, but our limited understanding of disease mechanisms has impeded the development of new treatments. The association between mitochondrial DNA (mtDNA) mutations, ageing and disease has been known for some time, but a causal link is mostly supported by extreme mouse-mutants or rare human genetic diseases. Our preliminary analysis has uncovered an unexpected, and enormous, diversity of hidden (or \u2018cryptic\u2019) mtDNA mutations at the single-cell level in aged humans. We have established new mathematical and experimental methods enabling us to show the functional consequences of these cryptic mutations, and have preliminary evidence they have aging-like effects on gene-expression which can be controlled by caloric-restriction. Here we will map the accumulation of cryptic-mtDNA-mutations in the human brain throughout the life-course, and then model this process in mice. We will determine whether three interventions can decelerate cryptic-mutation accumulation, and thereby slow progression in mouse models of Parkinson\u2019s disease. Parkinson\u2019s disease has been closely linked to age-related mtDNA mutations in humans. We anticipate this will show a direct link between the accumulation of cryptic-mtDNA-mutations in single-cells and age-related pathology at the single-cell level, and show that this is amenable to therapeutic manipulation.",
+              "Language": "en",
+              "Type": "scientific"
+            },
+            {
+              "value": "Background: Mitochondrial DNA (mtDNA) mutations accumulate with age, but it is not clear whether they contribute to common age-related diseases. Analysing thousands of single cells, our preliminary work has revealed an unexpected extraordinary diversity of different mtDNA-mutations that cannot be detected by analysing pooled cells in bulk tissue samples. These \u2018cryptic\u2019 mtDNA-mutations are acquired during life and appear to disrupt expression of genes linked to aging and neurodegeneration. Approach: We will map the single-cell landscape of mtDNA in the human brain throughout the lifecourse, and show how \u2018cryptic\u2019 mutations contribute to cellular ageing and neurodegenerative mechanisms. Modelling our observations in mice, we will determine whether three different interventions reduce the cryptic-mutation burden and thereby modify pathways of neurodegeneration. Impact: This will provide experimental evidence that cryptic-mtDNA-mutations contribute to ageing and neurodegeneration, and give evidence that this can be controlled, opening a new avenue for treatment.",
+              "Language": "en",
+              "Type": "lay"
+            }
+          ],
+          "Type": "Collaborative Award in Science",
+          "Stream": "Genetics, Genomics and Population Research",
+          "StartDate": "2022-10-01",
+          "EndDate": "2027-09-30",
+          "Amount": {
+            "value": 2094546.0,
+            "Currency": "GBP"
+          }
+        },
+        "Institution": {
+          "Name": "UNIVERSITY OF CAMBRIDGE",
+          "RORID": "ror.org/013meh722"
+        }
+      }
+    ]
+  }
+}

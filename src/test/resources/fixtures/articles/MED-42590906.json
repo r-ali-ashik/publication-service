@@ -1,0 +1,565 @@
+{
+  "version": "6.9",
+  "hitCount": 1,
+  "request": {
+    "queryString": "EXT_ID:42590906 SRC:MED",
+    "internalQuery": "EXT_ID:42590906 SRC:MED",
+    "resultType": "CORE",
+    "cursorMark": "%2A",
+    "pageSize": 1,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "42590906",
+        "source": "MED",
+        "pmid": "42590906",
+        "doi": "10.1002/pds.70446",
+        "title": "Antidepressant Use During Pregnancy and Birth Outcomes: Analysis From the UK, Norway, and Sweden.",
+        "authorString": "Martin FZ, Ahlqvist VH, Madley-Dowd P, Lundberg M, Cohen JM, Furu K, Rai D, Forbes H, Easey K, Håberg SE, Sharp GC, Magnusson C, Magnus MC.",
+        "authorList": {
+          "author": [
+            {
+              "fullName": "Martin FZ",
+              "firstName": "Florence Z",
+              "lastName": "Martin",
+              "initials": "FZ",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0002-6804-008X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "MRC Integrative Epidemiology Unit, University of Bristol, Bristol, UK."
+                  },
+                  {
+                    "affiliation": "Population Health Sciences, University of Bristol, Bristol, UK."
+                  },
+                  {
+                    "affiliation": "Centre for Academic Mental Health, University of Bristol, Bristol, UK."
+                  },
+                  {
+                    "affiliation": "Centre for Fertility and Health, Norwegian Institute for Public Health, Oslo, Norway."
+                  },
+                  {
+                    "affiliation": "Epidemiology and Scientific Strategy, IQVIA, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Ahlqvist VH",
+              "firstName": "Viktor H",
+              "lastName": "Ahlqvist",
+              "initials": "VH",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "MRC Integrative Epidemiology Unit, University of Bristol, Bristol, UK."
+                  },
+                  {
+                    "affiliation": "Department of Biomedicine, Aarhus University, Aarhus, Denmark."
+                  },
+                  {
+                    "affiliation": "Institute of Environmental Medicine, Karolinska Institutet, Solna, Sweden."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Madley-Dowd P",
+              "firstName": "Paul",
+              "lastName": "Madley-Dowd",
+              "initials": "P",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2932-9486"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "MRC Integrative Epidemiology Unit, University of Bristol, Bristol, UK."
+                  },
+                  {
+                    "affiliation": "Population Health Sciences, University of Bristol, Bristol, UK."
+                  },
+                  {
+                    "affiliation": "Centre for Academic Mental Health, University of Bristol, Bristol, UK."
+                  },
+                  {
+                    "affiliation": "NIHR Bristol Biomedical Research Centre, University Hospitals Bristol and Weston NHS Foundation Trust and University of Bristol, Bristol, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Lundberg M",
+              "firstName": "Michael",
+              "lastName": "Lundberg",
+              "initials": "M",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0009-0000-2409-023X"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Global Public Health, Karolinska Institutet, Solna, Sweden."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Cohen JM",
+              "firstName": "Jacqueline M",
+              "lastName": "Cohen",
+              "initials": "JM",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Fertility and Health, Norwegian Institute for Public Health, Oslo, Norway."
+                  },
+                  {
+                    "affiliation": "Department of Chronic Diseases, Norwegian Institute for Public Health, Oslo, Norway."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Furu K",
+              "firstName": "Kari",
+              "lastName": "Furu",
+              "initials": "K",
+              "authorId": {
+                "type": "ORCID",
+                "value": "0000-0003-2245-0179"
+              },
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Fertility and Health, Norwegian Institute for Public Health, Oslo, Norway."
+                  },
+                  {
+                    "affiliation": "Department of Chronic Diseases, Norwegian Institute for Public Health, Oslo, Norway."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Rai D",
+              "firstName": "Dheeraj",
+              "lastName": "Rai",
+              "initials": "D",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "MRC Integrative Epidemiology Unit, University of Bristol, Bristol, UK."
+                  },
+                  {
+                    "affiliation": "Population Health Sciences, University of Bristol, Bristol, UK."
+                  },
+                  {
+                    "affiliation": "Centre for Academic Mental Health, University of Bristol, Bristol, UK."
+                  },
+                  {
+                    "affiliation": "NIHR Bristol Biomedical Research Centre, University Hospitals Bristol and Weston NHS Foundation Trust and University of Bristol, Bristol, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Forbes H",
+              "firstName": "Harriet",
+              "lastName": "Forbes",
+              "initials": "H",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Non-Communicable Disease Epidemiology, London School of Hygiene and Tropical Medicine, London, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Easey K",
+              "firstName": "Kayleigh",
+              "lastName": "Easey",
+              "initials": "K",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "MRC Integrative Epidemiology Unit, University of Bristol, Bristol, UK."
+                  },
+                  {
+                    "affiliation": "Department of Psychological Science, University of Bristol, Bristol, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Håberg SE",
+              "firstName": "Siri E",
+              "lastName": "Håberg",
+              "initials": "SE",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Centre for Fertility and Health, Norwegian Institute for Public Health, Oslo, Norway."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Sharp GC",
+              "firstName": "Gemma C",
+              "lastName": "Sharp",
+              "initials": "GC",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "MRC Integrative Epidemiology Unit, University of Bristol, Bristol, UK."
+                  },
+                  {
+                    "affiliation": "Department of Psychology, University of Exeter, Exeter, UK."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Magnusson C",
+              "firstName": "Cecilia",
+              "lastName": "Magnusson",
+              "initials": "C",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "Department of Global Public Health, Karolinska Institutet, Solna, Sweden."
+                  }
+                ]
+              }
+            },
+            {
+              "fullName": "Magnus MC",
+              "firstName": "Maria C",
+              "lastName": "Magnus",
+              "initials": "MC",
+              "authorAffiliationDetailsList": {
+                "authorAffiliation": [
+                  {
+                    "affiliation": "MRC Integrative Epidemiology Unit, University of Bristol, Bristol, UK."
+                  },
+                  {
+                    "affiliation": "Centre for Fertility and Health, Norwegian Institute for Public Health, Oslo, Norway."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "authorIdList": {
+          "authorId": [
+            {
+              "type": "ORCID",
+              "value": "0000-0002-6804-008X"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2245-0179"
+            },
+            {
+              "type": "ORCID",
+              "value": "0000-0003-2932-9486"
+            },
+            {
+              "type": "ORCID",
+              "value": "0009-0000-2409-023X"
+            }
+          ]
+        },
+        "journalInfo": {
+          "issue": "9",
+          "volume": "35",
+          "journalIssueId": 4243048,
+          "dateOfPublication": "2026 Sep",
+          "monthOfPublication": 9,
+          "yearOfPublication": 2026,
+          "printPublicationDate": "2026-09-01",
+          "journal": {
+            "title": "Pharmacoepidemiology and drug safety",
+            "medlineAbbreviation": "Pharmacoepidemiol Drug Saf",
+            "essn": "1099-1557",
+            "issn": "1053-8569",
+            "isoabbreviation": "Pharmacoepidemiol Drug Saf",
+            "nlmid": "9208369"
+          }
+        },
+        "pubYear": "2026",
+        "pageInfo": "e70446",
+        "abstractText": "<h4>Purpose</h4>Although antidepressant use during pregnancy has been linked to adverse birth outcomes such as stillbirth and preterm delivery, existing evidence is conflicting and rarely presents absolute risk estimates. We aimed to assess the association between antidepressant use during pregnancy and birth outcomes, alongside estimates of absolute risk to aid clinical interpretation.<h4>Methods</h4>We conducted a multi-country cohort study using data from the UK Clinical Practice Research Datalink (1996-2018), Norwegian Medical Birth Registry (2009-2020), and Swedish Medical Birth Register (2006-2020). Discordant sibling analyses and paternal negative controls were used to investigate associations with stillbirth, neonatal death, gestational age, size for gestational age, and Apgar score < 7 at 5-min among pregnancies delivered at ≥ 22 weeks' gestation.<h4>Results</h4>Among 120 209 (4.8%) pregnancies exposed to antidepressants, maternal use was associated with stillbirth (adjusted pooled odds ratio [aOR] 1.16, 95% CI 1.05-1.28), preterm delivery (aOR 1.26, 95% CI 1.23-1.30), and low Apgar score (aOR 1.83, 95% CI 1.75-1.91). Associations persisted in sibling analyses with greater uncertainty. The predicted absolute risk of stillbirth was 0.34% among unexposed pregnancies and 0.40% among exposed. When restricting to mothers with depression or anxiety, the association with stillbirth attenuated (aOR 1.07, 95% CI 0.94-1.21). Paternal antidepressant use was modestly associated with preterm delivery and low Apgar score.<h4>Conclusions</h4>Maternal antidepressant use during pregnancy may be associated with increased risks of preterm delivery and low Apgar score, though absolute risks remain low. Residual confounding related to parental mental health is likely to explain part of these associations.",
+        "affiliation": "MRC Integrative Epidemiology Unit, University of Bristol, Bristol, UK.",
+        "publicationStatus": "ppublish",
+        "language": "eng",
+        "pubModel": "Print",
+        "pubTypeList": {
+          "pubType": [
+            "Journal Article"
+          ]
+        },
+        "grantsList": {
+          "grant": [
+            {
+              "grantId": "262700",
+              "agency": "Norges Forskningsråd",
+              "orderIn": 0
+            },
+            {
+              "grantId": "218495/Z/19/Z",
+              "agency": "Wellcome Trust",
+              "acronym": "WT_",
+              "orderIn": 0
+            },
+            {
+              "grantId": "947684",
+              "agency": "European Research Council",
+              "orderIn": 0
+            },
+            {
+              "agency": "Wellcome Trust",
+              "acronym": "WT_",
+              "orderIn": 0
+            },
+            {
+              "grantId": "273366",
+              "agency": "Norges Forskningsråd",
+              "orderIn": 0
+            }
+          ]
+        },
+        "meshHeadingList": {
+          "meshHeading": [
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Humans"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Pregnancy Complications",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "DT",
+                    "qualifierName": "drug therapy",
+                    "majorTopic_YN": "N"
+                  },
+                  {
+                    "abbreviation": "EP",
+                    "qualifierName": "epidemiology",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Premature Birth",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "CI",
+                    "qualifierName": "chemically induced",
+                    "majorTopic_YN": "N"
+                  },
+                  {
+                    "abbreviation": "EP",
+                    "qualifierName": "epidemiology",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Antidepressive Agents",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "AD",
+                    "qualifierName": "administration & dosage",
+                    "majorTopic_YN": "N"
+                  },
+                  {
+                    "abbreviation": "AE",
+                    "qualifierName": "adverse effects",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Apgar Score"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Pregnancy Outcome",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "EP",
+                    "qualifierName": "epidemiology",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Registries",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "SN",
+                    "qualifierName": "statistics & numerical data",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Cohort Studies"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Gestational Age"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Pregnancy"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Adult"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Infant, Newborn"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Norway",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "EP",
+                    "qualifierName": "epidemiology",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Sweden",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "EP",
+                    "qualifierName": "epidemiology",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Female"
+            },
+            {
+              "majorTopic_YN": "Y",
+              "descriptorName": "Stillbirth",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "EP",
+                    "qualifierName": "epidemiology",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "Young Adult"
+            },
+            {
+              "majorTopic_YN": "N",
+              "descriptorName": "United Kingdom",
+              "meshQualifierList": {
+                "meshQualifier": [
+                  {
+                    "abbreviation": "EP",
+                    "qualifierName": "epidemiology",
+                    "majorTopic_YN": "N"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "chemicalList": {
+          "chemical": [
+            {
+              "name": "Antidepressive Agents",
+              "registryNumber": "0"
+            }
+          ]
+        },
+        "subsetList": {
+          "subset": [
+            {
+              "code": "IM",
+              "name": "Index Medicus"
+            }
+          ]
+        },
+        "fullTextUrlList": {
+          "fullTextUrl": [
+            {
+              "availability": "Subscription required",
+              "availabilityCode": "S",
+              "documentStyle": "doi",
+              "site": "DOI",
+              "url": "https://doi.org/10.1002/pds.70446"
+            }
+          ]
+        },
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "hasPDF": "N",
+        "hasBook": "N",
+        "hasSuppl": "N",
+        "citedByCount": 0,
+        "hasData": "N",
+        "hasReferences": "Y",
+        "hasTextMinedTerms": "Y",
+        "hasDbCrossReferences": "N",
+        "hasLabsLinks": "N",
+        "hasEvaluations": "N",
+        "authMan": "N",
+        "epmcAuthMan": "N",
+        "nihAuthMan": "N",
+        "hasTMAccessionNumbers": "N",
+        "dateOfCompletion": "2026-08-13",
+        "dateOfCreation": "2026-08-13",
+        "firstIndexDate": "2026-08-15",
+        "dateOfRevision": "2026-08-16",
+        "firstPublicationDate": "2026-09-01"
+      }
+    ]
+  }
+}
